@@ -4,8 +4,8 @@ next 0 "root" @5
 attr -1 @6
 enter 0 @6
   next 0 "elem" @11
-  attr 1 @11
-end 10
+  attr 1 @12
+end 9
 == value
 init 0
 next 0 "root" @5
@@ -33,8 +33,8 @@ attr -1 @6
 enter 0 @6
   text -1 @6
   next 0 "elem" @11
-  attr 1 @11
-end 10
+  attr 1 @12
+end 9
 == random 1
 init 0
 next 0 "root" @5
@@ -49,8 +49,8 @@ next 0 "root" @5
 attr -1 @6
 enter 0 @6
   next 0 "elem" @11
-  attr 1 @11
-end 10
+  attr 1 @12
+end 9
 == random 3
 init 0
 next 0 "root" @5
