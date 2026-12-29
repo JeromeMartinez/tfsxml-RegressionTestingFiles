@@ -2,38 +2,30 @@
 init 0
 next 0 object - @0
 enter 0 @1
-  next 0 string - @1
-  value 0 string "a" @4
-  next -1 @5
-next -1 @5
-end 8
+  next -1 @1
+next -1 @1
+end 12
 == value
 init 0
 next 0 object - @0
 enter 0 @1
-  next 0 string - @1
-  value 0 string "a" @4
-  next -1 @5
-next -1 @5
-end 8
+  next -1 @1
+next -1 @1
+end 12
 == skip
 init 0
 next 0 object - @0
 enter 0 @1
-  next 0 string - @1
-  next -1 @5
-next -1 @5
-end 8
+  next -1 @1
+next -1 @1
+end 12
 == random 1
 init 0
 next 0 object - @0
 enter 0 @1
-  next 0 string - @1
-  enter -1 @1
-  value 0 string "a" @4
-leave 0 @13
-next -1 @13
-end 0
+  next -1 @1
+next -1 @1
+end 12
 == random 2
 init 0
 next 0 object - @0

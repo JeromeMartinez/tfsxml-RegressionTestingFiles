@@ -1,0 +1,7 @@
+<!DOCTYPE doc SYSTEM "a>b.dtd" [
+<!-- it's a comment ]> -->
+<?pi ]>?>
+<!ENTITY e "]>">
+<!ENTITY f '">'>
+] >
+<doc a="1">x</doc>

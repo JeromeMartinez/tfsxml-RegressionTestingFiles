@@ -6,12 +6,10 @@ enter 0 @1
   enter 0 @6
     next 0 number - @6
     value 0 number "1" @7
-    next -1 @8
-  next 0 number "b" @13
-  value 0 number "2" @14
-  next -1 @15
-next -1 @15
-end 0
+    next -1 @7
+  next -1 @7
+next -1 @7
+end 8
 == value
 init 0
 next 0 object - @0
@@ -20,18 +18,18 @@ enter 0 @1
   value -1 @5
   next 0 number "b" @13
   value 0 number "2" @14
-  next -1 @15
-next -1 @15
-end 0
+  next -1 @14
+next -1 @14
+end 1
 == skip
 init 0
 next 0 object - @0
 enter 0 @1
   next 0 array "a" @5
   next 0 number "b" @13
-  next -1 @15
-next -1 @15
-end 0
+  next -1 @14
+next -1 @14
+end 1
 == random 1
 init 0
 next 0 object - @0
@@ -41,10 +39,12 @@ enter 0 @1
     next 0 number - @6
     enter -1 @6
     value 0 number "1" @7
-    next -1 @8
-leave 0 @15
-next -1 @15
-end 0
+    next -1 @7
+leave 0 @8
+next 0 number "b" @13
+enter -1 @13
+next -1 @14
+end 1
 == random 2
 init 0
 next 0 object - @0

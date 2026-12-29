@@ -1,0 +1,82 @@
+== tree
+init 0
+next 0 "!DOCTYPE doc SYSTEM \"a>b.dtd\" [\n<!-- it's a comment ]> -->\n<?pi ]>?>\n<!ENTITY e \"]>\">\n<!ENTITY f '\">'>\n] " @107
+next 0 "doc" @112
+attr 0 "a" "1" @118
+attr -1 @119
+enter 0 @119
+  next -1 "doc" @126
+next 1 @127
+end 0
+== value
+init 0
+next 0 "!DOCTYPE doc SYSTEM \"a>b.dtd\" [\n<!-- it's a comment ]> -->\n<?pi ]>?>\n<!ENTITY e \"]>\">\n<!ENTITY f '\">'>\n] " @107
+next 0 "doc" @112
+attr 0 "a" "1" @118
+attr -1 @119
+value 0 "x" @120
+next 1 @127
+end 0
+== skip
+init 0
+next 0 "!DOCTYPE doc SYSTEM \"a>b.dtd\" [\n<!-- it's a comment ]> -->\n<?pi ]>?>\n<!ENTITY e \"]>\">\n<!ENTITY f '\">'>\n] " @107
+next 0 "doc" @112
+next 1 @127
+end 0
+== enter
+init 0
+next 0 "!DOCTYPE doc SYSTEM \"a>b.dtd\" [\n<!-- it's a comment ]> -->\n<?pi ]>?>\n<!ENTITY e \"]>\">\n<!ENTITY f '\">'>\n] " @107
+next 0 "doc" @112
+enter 0 @119
+  next -1 "doc" @126
+next 1 @127
+end 0
+== mixed
+init 0
+text -1 @0
+next 0 "!DOCTYPE doc SYSTEM \"a>b.dtd\" [\n<!-- it's a comment ]> -->\n<?pi ]>?>\n<!ENTITY e \"]>\">\n<!ENTITY f '\">'>\n] " @107
+text 0 "\n" @108
+next 0 "doc" @112
+attr 0 "a" "1" @118
+attr -1 @119
+enter 0 @119
+  text 0 "x" @120
+  next -1 "doc" @126
+text 1 @126
+end 1
+== random 1
+init 0
+next 0 "!DOCTYPE doc SYSTEM \"a>b.dtd\" [\n<!-- it's a comment ]> -->\n<?pi ]>?>\n<!ENTITY e \"]>\">\n<!ENTITY f '\">'>\n] " @107
+attr -1 @107
+value -1 @107
+enter -1 @107
+next 0 "doc" @112
+attr 0 "a" "1" @118
+attr -1 @119
+next 1 @127
+end 0
+== random 2
+init 0
+next 0 "!DOCTYPE doc SYSTEM \"a>b.dtd\" [\n<!-- it's a comment ]> -->\n<?pi ]>?>\n<!ENTITY e \"]>\">\n<!ENTITY f '\">'>\n] " @107
+attr -1 @107
+enter -1 @107
+next 0 "doc" @112
+attr 0 "a" "1" @118
+enter 0 @119
+  next -1 "doc" @126
+next 1 @127
+end 0
+== random 3
+init 0
+next 0 "!DOCTYPE doc SYSTEM \"a>b.dtd\" [\n<!-- it's a comment ]> -->\n<?pi ]>?>\n<!ENTITY e \"]>\">\n<!ENTITY f '\">'>\n] " @107
+attr -1 @107
+attr -1 @107
+attr -1 @107
+next 0 "doc" @112
+attr 0 "a" "1" @118
+attr -1 @119
+enter 0 @119
+  text 0 "x" @120
+  next -1 "doc" @126
+next 1 @127
+end 0

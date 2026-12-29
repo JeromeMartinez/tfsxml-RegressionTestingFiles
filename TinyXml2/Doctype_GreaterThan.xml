@@ -1,0 +1,4 @@
+<!DOCTYPE doc SYSTEM "a>b.dtd" [
+<!ENTITY e "]>">
+]>
+<doc a="1">x</doc>

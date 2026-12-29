@@ -1,0 +1,33 @@
+== tree
+init 0
+next 1 @0
+end 42
+== value
+init 0
+next 1 @0
+end 42
+== skip
+init 0
+next 1 @0
+end 42
+== enter
+init 0
+next 1 @0
+end 42
+== mixed
+init 0
+text -1 @0
+next 1 @0
+end 42
+== random 1
+init 0
+next 1 @0
+end 42
+== random 2
+init 0
+next 1 @0
+end 42
+== random 3
+init 0
+next 1 @0
+end 42

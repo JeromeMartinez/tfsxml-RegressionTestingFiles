@@ -1,0 +1,56 @@
+#### mode 0
+result=0 error=0,0,"XML_SUCCESS",0 bom=0
+str="Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0"
+document (null) line=1 ids=-1,1,5,-1,-1,01
+  unknown "DOCTYPE doc SYSTEM \"a" line=1 ids=0,-1,-1,-1,2,11
+  text "b.dtd\" [\x0A" line=1 ids=0,-1,-1,1,3,11
+  unknown "ENTITY e \"]" line=2 ids=0,-1,-1,2,4,11
+  text "\">\x0A]>\x0A" line=2 ids=0,-1,-1,3,5,11
+  element "doc" line=4 ids=0,6,6,4,-1,01 closing=0 text="x" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,-1,-1,-1,-1,-1,-1
+  @"a"="1" line=4 values=1,1,1,1,1,1 find=0 attr=111 query=0,1,01,1,1
+  missing=1300
+    text "x" line=4 ids=5,-1,-1,-1,-1,11
+root=5
+print 81 "<!DOCTYPE doc SYSTEM \"a>b.dtd\" [\x0A\x0A<!ENTITY e \"]>\"&gt;\x0A]&gt;\x0A\x0A<doc a=\"1\">x</doc>\x0A"
+compact 78 "<!DOCTYPE doc SYSTEM \"a>b.dtd\" [\x0A<!ENTITY e \"]>\"&gt;\x0A]&gt;\x0A<doc a=\"1\">x</doc>"
+root 20 "<doc a=\"1\">x</doc>\x0A"
+root_depth 27 "        <doc a=\"1\">x</doc>"
+clear=0,"Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0",1
+#### mode 1: same as mode 0
+#### mode 2: same as mode 0
+#### mode 3
+result=0 error=0,0,"XML_SUCCESS",0 bom=0
+str="Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0"
+document (null) line=1 ids=-1,1,5,-1,-1,01
+  unknown "DOCTYPE doc SYSTEM \"a" line=1 ids=0,-1,-1,-1,2,11
+  text "b.dtd\" [\x0A" line=1 ids=0,-1,-1,1,3,11
+  unknown "ENTITY e \"]" line=2 ids=0,-1,-1,2,4,11
+  text "\">\x0A]>\x0A" line=2 ids=0,-1,-1,3,5,11
+  element "doc" line=4 ids=0,6,6,4,-1,01 closing=0 text="x" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,-1,-1,-1,-1,-1,-1
+  @"a"="1" line=4 values=1,1,1,1,1,1 find=0 attr=111 query=0,1,01,1,1
+  missing=1300
+    text "x" line=4 ids=5,-1,-1,-1,-1,11
+root=5
+print 58 "<!DOCTYPE doc SYSTEM \"a>\x0A<!ENTITY e \"]>\x0A<doc a=\"\"></doc>\x0A"
+compact 55 "<!DOCTYPE doc SYSTEM \"a><!ENTITY e \"]><doc a=\"\"></doc>"
+root 20 "<doc a=\"1\">x</doc>\x0A"
+root_depth 27 "        <doc a=\"1\">x</doc>"
+clear=0,"Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0",1
+#### mode 4
+result=0 error=0,0,"XML_SUCCESS",0 bom=0
+str="Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0"
+document (null) line=1 ids=-1,1,5,-1,-1,01
+  unknown "DOCTYPE doc SYSTEM \"a" line=1 ids=0,-1,-1,-1,2,11
+  text "b.dtd\" [" line=1 ids=0,-1,-1,1,3,11
+  unknown "ENTITY e \"]" line=2 ids=0,-1,-1,2,4,11
+  text "\"> ]>" line=2 ids=0,-1,-1,3,5,11
+  element "doc" line=4 ids=0,6,6,4,-1,01 closing=0 text="x" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,-1,-1,-1,-1,-1,-1
+  @"a"="1" line=4 values=1,1,1,1,1,1 find=0 attr=111 query=0,1,01,1,1
+  missing=1300
+    text "x" line=4 ids=5,-1,-1,-1,-1,11
+root=5
+print 79 "<!DOCTYPE doc SYSTEM \"a>b.dtd\" [\x0A<!ENTITY e \"]>\"&gt; ]&gt;\x0A<doc a=\"1\">x</doc>\x0A"
+compact 76 "<!DOCTYPE doc SYSTEM \"a>b.dtd\" [<!ENTITY e \"]>\"&gt; ]&gt;<doc a=\"1\">x</doc>"
+root 20 "<doc a=\"1\">x</doc>\x0A"
+root_depth 27 "        <doc a=\"1\">x</doc>"
+clear=0,"Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0",1

@@ -1,0 +1,49 @@
+== tree
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  value 0 string "a" @4
+  next -1 @4
+next -1 @4
+end 8
+== value
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  value 0 string "a" @4
+  next -1 @4
+next -1 @4
+end 8
+== skip
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  next -1 @4
+next -1 @4
+end 8
+== random 1
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  enter -1 @1
+  value 0 string "a" @4
+leave 0 @11
+next -1 @11
+end 1
+== random 2
+init 0
+next 0 array - @0
+leave -1 @0
+next -1 @11
+end 1
+== random 3
+init 0
+next 0 array - @0
+value -1 @0
+value -1 @0
+next -1 @11
+end 1
