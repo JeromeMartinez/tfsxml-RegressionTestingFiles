@@ -1,0 +1,64 @@
+== tree
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  value 0 string "\\\"\\\\\\/\\b\\f\\n\\r\\t" -> "\"\\/\x08\x0C\n\r\t" @19
+  next 0 string - @20
+  value 0 string "a\\nb" -> "a\nb" @26
+  next 0 string - @27
+  value 0 string "\\\\" -> "\\" @31
+  next 0 string - @32
+  value 0 string "\\\\\\\"" -> "\\\"" @38
+  next -1 @39
+next -1 @39
+end 0
+== value
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  value 0 string "\\\"\\\\\\/\\b\\f\\n\\r\\t" -> "\"\\/\x08\x0C\n\r\t" @19
+  next 0 string - @20
+  value 0 string "a\\nb" -> "a\nb" @26
+  next 0 string - @27
+  value 0 string "\\\\" -> "\\" @31
+  next 0 string - @32
+  value 0 string "\\\\\\\"" -> "\\\"" @38
+  next -1 @39
+next -1 @39
+end 0
+== skip
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  next 0 string - @20
+  next 0 string - @27
+  next 0 string - @32
+  next -1 @39
+next -1 @39
+end 0
+== random 1
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  enter -1 @1
+  value 0 string "\\\"\\\\\\/\\b\\f\\n\\r\\t" -> "\"\\/\x08\x0C\n\r\t" @19
+leave 0 @39
+next -1 @39
+end 0
+== random 2
+init 0
+next 0 array - @0
+leave -1 @0
+next -1 @39
+end 0
+== random 3
+init 0
+next 0 array - @0
+value -1 @0
+value -1 @0
+next -1 @39
+end 0

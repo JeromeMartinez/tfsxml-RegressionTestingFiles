@@ -1,0 +1,98 @@
+== tree
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "creatingLibrary" @23
+  enter 0 @24
+    next 0 string "name" @33
+    value 0 string "Lib" @38
+    next 0 string "version" @51
+    value 0 string "1.0" @56
+    next -1 @58
+  next 0 object "media" @71
+  enter 0 @72
+    next 0 string "@ref" @85
+    value 0 string "a \\\"test\\\".mkv" -> "a \"test\".mkv" @101
+    next 0 array "track" @116
+    enter 0 @117
+      next 0 object - @124
+      enter 0 @125
+        next 0 string "@type" @135
+        value 0 string "General" @144
+        next 0 string "FileSize" @158
+        value 0 string "1024" @164
+        next 0 number "Duration" @178
+        value 0 number "1.5" @181
+        next -1 @183
+      next 0 object - @191
+      enter 0 @192
+        next 0 string "@type" @202
+        value 0 string "Video" @209
+        next 0 number "Width" @220
+        value 0 number "1920" @224
+        next 0 null "HDR" @233
+        value 0 null "null" @237
+        next 0 object "extra" @248
+        enter 0 @249
+          next 0 array "Flags" @259
+          enter 0 @260
+            next 0 boolean - @261
+            value 0 boolean "true" @265
+            next 0 boolean - @267
+            value 0 boolean "false" @272
+            next -1 @274
+          next -1 @276
+        next -1 @278
+      next -1 @284
+    next -1 @288
+  next -1 @290
+next -1 @290
+end 1
+== value
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "creatingLibrary" @23
+  value -1 @23
+  next 0 object "media" @71
+  value -1 @71
+  next -1 @290
+next -1 @290
+end 1
+== skip
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "creatingLibrary" @23
+  next 0 object "media" @71
+  next -1 @290
+next -1 @290
+end 1
+== random 1
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "creatingLibrary" @23
+  enter 0 @24
+    next 0 string "name" @33
+    enter -1 @33
+    value 0 string "Lib" @38
+    next 0 string "version" @51
+    enter -1 @51
+    next -1 @58
+leave 0 @290
+next -1 @290
+end 1
+== random 2
+init 0
+next 0 object - @0
+leave -1 @0
+next -1 @290
+end 1
+== random 3
+init 0
+next 0 object - @0
+value -1 @0
+value -1 @0
+next -1 @290
+end 1

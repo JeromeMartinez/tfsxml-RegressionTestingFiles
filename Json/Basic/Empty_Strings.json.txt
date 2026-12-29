@@ -1,0 +1,54 @@
+== tree
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 string "" @4
+  value 0 string "" @6
+  next 0 string "a" @11
+  value 0 string "" @13
+  next -1 @14
+next -1 @14
+end 0
+== value
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 string "" @4
+  value 0 string "" @6
+  next 0 string "a" @11
+  value 0 string "" @13
+  next -1 @14
+next -1 @14
+end 0
+== skip
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 string "" @4
+  next 0 string "a" @11
+  next -1 @14
+next -1 @14
+end 0
+== random 1
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 string "" @4
+  enter -1 @4
+  value 0 string "" @6
+leave 0 @14
+next -1 @14
+end 0
+== random 2
+init 0
+next 0 object - @0
+leave -1 @0
+next -1 @14
+end 0
+== random 3
+init 0
+next 0 object - @0
+value -1 @0
+value -1 @0
+next -1 @14
+end 0

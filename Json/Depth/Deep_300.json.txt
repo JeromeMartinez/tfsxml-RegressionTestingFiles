@@ -1,0 +1,148 @@
+== tree
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "a" @5
+  enter 0 @6
+    next 0 object "a" @10
+    enter 0 @11
+      next 0 object "a" @15
+      enter 0 @16
+        next 0 object "a" @20
+        enter 0 @21
+          next 0 object "a" @25
+          enter 0 @26
+            next 0 object "a" @30
+            enter 0 @31
+              next 0 object "a" @35
+              enter 0 @36
+                next 0 object "a" @40
+                enter 0 @41
+                  next 0 object "a" @45
+                  enter 0 @46
+                    next 0 object "a" @50
+                    enter 0 @51
+                      next 0 object "a" @55
+                      enter 0 @56
+                        next 0 object "a" @60
+                        enter 0 @61
+                          next 0 object "a" @65
+                          enter 0 @66
+                            next 0 object "a" @70
+                            enter 0 @71
+                              next 0 object "a" @75
+                              enter 0 @76
+                                next 0 object "a" @80
+                                enter 0 @81
+                                  next 0 object "a" @85
+                                  enter 0 @86
+                                    next 0 object "a" @90
+                                    enter 0 @91
+                                      next 0 object "a" @95
+                                      enter 0 @96
+                                        next 0 object "a" @100
+                                        enter 0 @101
+                                          next 0 object "a" @105
+                                          enter 0 @106
+                                            next 0 object "a" @110
+                                            enter 0 @111
+                                              next 0 object "a" @115
+                                              enter 0 @116
+                                                next 0 object "a" @120
+                                                enter 0 @121
+                                                  next 0 object "a" @125
+                                                  enter 0 @126
+                                                    next 0 object "a" @130
+                                                    enter 0 @131
+                                                      next 0 object "a" @135
+                                                      enter 0 @136
+                                                        next 0 object "a" @140
+                                                        enter 0 @141
+                                                          next 0 object "a" @145
+                                                          enter 0 @146
+                                                            next 0 object "a" @150
+                                                            enter 0 @151
+                                                              next 0 object "a" @155
+                                                              enter 0 @156
+                                                                next 0 object "a" @160
+                                                                next -1 @1770
+                                                              next -1 @1771
+                                                            next -1 @1772
+                                                          next -1 @1773
+                                                        next -1 @1774
+                                                      next -1 @1775
+                                                    next -1 @1776
+                                                  next -1 @1777
+                                                next -1 @1778
+                                              next -1 @1779
+                                            next -1 @1780
+                                          next -1 @1781
+                                        next -1 @1782
+                                      next -1 @1783
+                                    next -1 @1784
+                                  next -1 @1785
+                                next -1 @1786
+                              next -1 @1787
+                            next -1 @1788
+                          next -1 @1789
+                        next -1 @1790
+                      next -1 @1791
+                    next -1 @1792
+                  next -1 @1793
+                next -1 @1794
+              next -1 @1795
+            next -1 @1796
+          next -1 @1797
+        next -1 @1798
+      next -1 @1799
+    next -1 @1800
+  next -1 @1801
+next -1 @1801
+end 0
+== value
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "a" @5
+  value -1 @5
+  next -1 @1801
+next -1 @1801
+end 0
+== skip
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "a" @5
+  next -1 @1801
+next -1 @1801
+end 0
+== random 1
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "a" @5
+  enter 0 @6
+    next 0 object "a" @10
+    enter 0 @11
+      next 0 object "a" @15
+      enter 0 @16
+        next 0 object "a" @20
+        leave 0 @1798
+      next -1 @1799
+    next -1 @1800
+leave 0 @1801
+next -1 @1801
+end 0
+== random 2
+init 0
+next 0 object - @0
+leave -1 @0
+next -1 @1801
+end 0
+== random 3
+init 0
+next 0 object - @0
+value -1 @0
+value -1 @0
+next -1 @1801
+end 0

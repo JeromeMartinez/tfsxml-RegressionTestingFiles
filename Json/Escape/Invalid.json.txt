@@ -1,0 +1,79 @@
+== tree
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  value 0 string "\\x" @5
+  next 0 string - @6
+  value 0 string "\\u12" @12
+  next 0 string - @13
+  value 0 string "\\u12G4" @21
+  next 0 string - @22
+  value 0 string "\\ud800" -> "\xEF\xBF\xBD" @30
+  next 0 string - @31
+  value 0 string "\\ud800a" -> "\xEF\xBF\xBDa" @40
+  next 0 string - @41
+  value 0 string "\\udc00\\ud800" -> "\xEF\xBF\xBD\xEF\xBF\xBD" @55
+  next 0 string - @56
+  value 0 string "\\ud800\\u0041" -> "\xEF\xBF\xBDA" @70
+  next -1 @71
+next -1 @71
+end 0
+== value
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  value 0 string "\\x" @5
+  next 0 string - @6
+  value 0 string "\\u12" @12
+  next 0 string - @13
+  value 0 string "\\u12G4" @21
+  next 0 string - @22
+  value 0 string "\\ud800" -> "\xEF\xBF\xBD" @30
+  next 0 string - @31
+  value 0 string "\\ud800a" -> "\xEF\xBF\xBDa" @40
+  next 0 string - @41
+  value 0 string "\\udc00\\ud800" -> "\xEF\xBF\xBD\xEF\xBF\xBD" @55
+  next 0 string - @56
+  value 0 string "\\ud800\\u0041" -> "\xEF\xBF\xBDA" @70
+  next -1 @71
+next -1 @71
+end 0
+== skip
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  next 0 string - @6
+  next 0 string - @13
+  next 0 string - @22
+  next 0 string - @31
+  next 0 string - @41
+  next 0 string - @56
+  next -1 @71
+next -1 @71
+end 0
+== random 1
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  enter -1 @1
+  value 0 string "\\x" @5
+leave 0 @71
+next -1 @71
+end 0
+== random 2
+init 0
+next 0 array - @0
+leave -1 @0
+next -1 @71
+end 0
+== random 3
+init 0
+next 0 array - @0
+value -1 @0
+value -1 @0
+next -1 @71
+end 0

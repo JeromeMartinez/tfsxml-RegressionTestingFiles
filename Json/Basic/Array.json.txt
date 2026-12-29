@@ -1,0 +1,81 @@
+== tree
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 number - @1
+  value 0 number "1" @2
+  next 0 string - @3
+  value 0 string "two" @8
+  next 0 boolean - @9
+  value 0 boolean "true" @13
+  next 0 boolean - @14
+  value 0 boolean "false" @19
+  next 0 null - @20
+  value 0 null "null" @24
+  next 0 array - @25
+  enter 0 @26
+    next -1 @27
+  next 0 object - @28
+  enter 0 @29
+    next -1 @30
+  next -1 @31
+next -1 @31
+end 0
+== value
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 number - @1
+  value 0 number "1" @2
+  next 0 string - @3
+  value 0 string "two" @8
+  next 0 boolean - @9
+  value 0 boolean "true" @13
+  next 0 boolean - @14
+  value 0 boolean "false" @19
+  next 0 null - @20
+  value 0 null "null" @24
+  next 0 array - @25
+  value -1 @25
+  next 0 object - @28
+  value -1 @28
+  next -1 @31
+next -1 @31
+end 0
+== skip
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 number - @1
+  next 0 string - @3
+  next 0 boolean - @9
+  next 0 boolean - @14
+  next 0 null - @20
+  next 0 array - @25
+  next 0 object - @28
+  next -1 @31
+next -1 @31
+end 0
+== random 1
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 number - @1
+  enter -1 @1
+  value 0 number "1" @2
+leave 0 @31
+next -1 @31
+end 0
+== random 2
+init 0
+next 0 array - @0
+leave -1 @0
+next -1 @31
+end 0
+== random 3
+init 0
+next 0 array - @0
+value -1 @0
+value -1 @0
+next -1 @31
+end 0

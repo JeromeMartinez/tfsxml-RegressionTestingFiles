@@ -10,6 +10,9 @@ Streamable XML parser.
   compatibility layer of tfsxml (`NAME.xml.txt`), for the
   `RegressionTest_TinyXml2` tool and as seed corpus for its fuzzing, see
   [TinyXml2/ReadMe.txt](TinyXml2/ReadMe.txt).
+- `Json`: JSON files with the expected traces of tfsjson (`NAME.json.txt`), for
+  the `RegressionTest` tool and as seed corpus for its fuzzing, see
+  [Json/ReadMe.txt](Json/ReadMe.txt).
 
 All the files were written for the test suite, they contain no third-party
 content and are dedicated to the public domain (CC0 1.0).

@@ -1,0 +1,10 @@
+{
+  "creatingLibrary": { "name": "Lib", "version": "1.0" },
+  "media": {
+    "@ref": "a \"test\".mkv",
+    "track": [
+      { "@type": "General", "FileSize": "1024", "Duration": 1.5 },
+      { "@type": "Video", "Width": 1920, "HDR": null, "extra": { "Flags": [ true, false ] } }
+    ]
+  }
+}

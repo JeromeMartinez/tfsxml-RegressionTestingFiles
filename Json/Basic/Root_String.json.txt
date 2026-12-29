@@ -1,0 +1,36 @@
+== tree
+init 0
+next 0 string - @0
+value 0 string "text" @6
+next -1 @6
+end 0
+== value
+init 0
+next 0 string - @0
+value 0 string "text" @6
+next -1 @6
+end 0
+== skip
+init 0
+next 0 string - @0
+next -1 @6
+end 0
+== random 1
+init 0
+next 0 string - @0
+enter -1 @0
+next -1 @6
+end 0
+== random 2
+init 0
+next 0 string - @0
+leave -1 @0
+next -1 @6
+end 0
+== random 3
+init 0
+next 0 string - @0
+value 0 string "text" @6
+value -1 @6
+next -1 @6
+end 0

@@ -1,0 +1,59 @@
+== tree
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  value 0 string "\\u0041\\u00e9\\u20AC" -> "A\xC3\xA9\xE2\x82\xAC" @21
+  next 0 string - @22
+  value 0 string "\\u0000" -> "\x00" @30
+  next 0 string - @31
+  value 0 string "\\ud83d\\ude00\\uDBFF\\uDFFF" -> "\xF0\x9F\x98\x80\xF4\x8F\xBF\xBF" @57
+  next -1 @58
+next -1 @58
+end 0
+== value
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  value 0 string "\\u0041\\u00e9\\u20AC" -> "A\xC3\xA9\xE2\x82\xAC" @21
+  next 0 string - @22
+  value 0 string "\\u0000" -> "\x00" @30
+  next 0 string - @31
+  value 0 string "\\ud83d\\ude00\\uDBFF\\uDFFF" -> "\xF0\x9F\x98\x80\xF4\x8F\xBF\xBF" @57
+  next -1 @58
+next -1 @58
+end 0
+== skip
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  next 0 string - @22
+  next 0 string - @31
+  next -1 @58
+next -1 @58
+end 0
+== random 1
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 string - @1
+  enter -1 @1
+  value 0 string "\\u0041\\u00e9\\u20AC" -> "A\xC3\xA9\xE2\x82\xAC" @21
+leave 0 @58
+next -1 @58
+end 0
+== random 2
+init 0
+next 0 array - @0
+leave -1 @0
+next -1 @58
+end 0
+== random 3
+init 0
+next 0 array - @0
+value -1 @0
+value -1 @0
+next -1 @58
+end 0

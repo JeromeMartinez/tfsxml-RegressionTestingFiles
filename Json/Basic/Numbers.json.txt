@@ -1,0 +1,74 @@
+== tree
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 number - @1
+  value 0 number "0" @2
+  next 0 number - @3
+  value 0 number "-0" @5
+  next 0 number - @6
+  value 0 number "1.5" @9
+  next 0 number - @10
+  value 0 number "-1.5E+3" @17
+  next 0 number - @18
+  value 0 number "1e-10" @23
+  next 0 number - @24
+  value 0 number "12345678901234567890" @44
+  next -1 @45
+next -1 @45
+end 0
+== value
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 number - @1
+  value 0 number "0" @2
+  next 0 number - @3
+  value 0 number "-0" @5
+  next 0 number - @6
+  value 0 number "1.5" @9
+  next 0 number - @10
+  value 0 number "-1.5E+3" @17
+  next 0 number - @18
+  value 0 number "1e-10" @23
+  next 0 number - @24
+  value 0 number "12345678901234567890" @44
+  next -1 @45
+next -1 @45
+end 0
+== skip
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 number - @1
+  next 0 number - @3
+  next 0 number - @6
+  next 0 number - @10
+  next 0 number - @18
+  next 0 number - @24
+  next -1 @45
+next -1 @45
+end 0
+== random 1
+init 0
+next 0 array - @0
+enter 0 @1
+  next 0 number - @1
+  enter -1 @1
+  value 0 number "0" @2
+leave 0 @45
+next -1 @45
+end 0
+== random 2
+init 0
+next 0 array - @0
+leave -1 @0
+next -1 @45
+end 0
+== random 3
+init 0
+next 0 array - @0
+value -1 @0
+value -1 @0
+next -1 @45
+end 0

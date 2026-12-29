@@ -1,0 +1,64 @@
+== tree
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 string "a" @5
+  value 0 string "\\\\\\\"]}" -> "\\\"]}" @13
+  next 0 array "b" @18
+  enter 0 @19
+    next 0 string - @19
+    value 0 string "[" @22
+    next 0 string - @23
+    value 0 string "{" @26
+    next -1 @27
+  next 0 string "c" @32
+  value 0 string "end" @37
+  next -1 @38
+next -1 @38
+end 0
+== value
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 string "a" @5
+  value 0 string "\\\\\\\"]}" -> "\\\"]}" @13
+  next 0 array "b" @18
+  value -1 @18
+  next 0 string "c" @32
+  value 0 string "end" @37
+  next -1 @38
+next -1 @38
+end 0
+== skip
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 string "a" @5
+  next 0 array "b" @18
+  next 0 string "c" @32
+  next -1 @38
+next -1 @38
+end 0
+== random 1
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 string "a" @5
+  enter -1 @5
+  value 0 string "\\\\\\\"]}" -> "\\\"]}" @13
+leave 0 @38
+next -1 @38
+end 0
+== random 2
+init 0
+next 0 object - @0
+leave -1 @0
+next -1 @38
+end 0
+== random 3
+init 0
+next 0 object - @0
+value -1 @0
+value -1 @0
+next -1 @38
+end 0
