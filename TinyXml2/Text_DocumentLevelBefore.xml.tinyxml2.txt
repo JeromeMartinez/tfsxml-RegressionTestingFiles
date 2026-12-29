@@ -1,0 +1,2 @@
+text 0 "abc"
+next 0 "r"

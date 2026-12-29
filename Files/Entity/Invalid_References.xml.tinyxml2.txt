@@ -1,0 +1,4 @@
+next 0 "a"
+enter 0
+  text 0 "&unknown; &amp &#xZZ; "
+  next -1 "a"

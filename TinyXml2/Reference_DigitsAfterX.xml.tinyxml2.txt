@@ -1,0 +1,4 @@
+next 0 "r"
+enter 0
+  text 0 "\x02\x02"
+  next -1 "r"

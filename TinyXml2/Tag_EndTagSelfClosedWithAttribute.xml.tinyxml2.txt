@@ -1,0 +1,5 @@
+next 0 "r"
+enter 0
+  next 0 "a"
+  attr 0 "b" "1"
+  next -1 "r"
