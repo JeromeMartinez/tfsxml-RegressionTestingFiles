@@ -6,10 +6,12 @@ enter 0 @1
   enter 0 @7
     next 0 number "b" @12
     value 0 number "1" @13
-    next -1 @13
-  next -1 @13
-next -1 @13
-end 11
+    next -1 @14
+  next 0 number "c" @21
+  value 0 number "2" @22
+  next -1 @23
+next -1 @23
+end 1
 == value
 init 0
 next 0 object - @0
@@ -39,10 +41,8 @@ enter 0 @1
     next 0 number "b" @12
     enter -1 @12
     value 0 number "1" @13
-    next -1 @13
-leave 0 @14
-next 0 number "c" @21
-enter -1 @21
+    next -1 @14
+leave 0 @23
 next -1 @23
 end 1
 == random 2
