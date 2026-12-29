@@ -1,0 +1,77 @@
+== tree
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "a" @5
+  enter 0 @6
+    next 0 string - @6
+    value 0 string "b" @9
+    next -1 "}" @10
+  next 0 object "c" @15
+  enter 0 @16
+    next 0 number - @16
+    value 0 number "1" @17
+    next 0 string - @18
+    value 0 string "d" @21
+    next 0 array - @22
+    enter 0 @23
+      next 0 number - @23
+      value 0 number "2" @24
+      next -1 "]" @25
+    next 0 number "e" @30
+    value 0 number "3" @31
+    next -1 "}" @33
+  next 0 string "f" @38
+  value 0 string "g" @41
+  next -1 "}" @42
+next 1 @43
+end 0
+== value
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "a" @5
+  value -1 @5
+  next 0 object "c" @15
+  value -1 @15
+  next 0 string "f" @38
+  value 0 string "g" @41
+  next -1 "}" @42
+next 1 @43
+end 0
+== skip
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "a" @5
+  next 0 object "c" @15
+  next 0 string "f" @38
+  next -1 "}" @42
+next 1 @43
+end 0
+== random 1
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 object "a" @5
+  enter 0 @6
+    next 0 string - @6
+    enter -1 @6
+    value 0 string "b" @9
+    next -1 "}" @10
+leave 0 @42
+next 1 @43
+end 0
+== random 2
+init 0
+next 0 object - @0
+leave -1 @0
+next 1 @43
+end 0
+== random 3
+init 0
+next 0 object - @0
+value -1 @0
+value -1 @0
+next 1 @43
+end 0

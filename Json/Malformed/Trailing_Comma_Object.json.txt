@@ -4,26 +4,26 @@ next 0 object - @0
 enter 0 @1
   next 0 number "a" @6
   value 0 number "1" @7
-  next -1 @8
-next -1 @8
-end 2
+  next -1 "}" @9
+next 1 @10
+end 0
 == value
 init 0
 next 0 object - @0
 enter 0 @1
   next 0 number "a" @6
   value 0 number "1" @7
-  next -1 @8
-next -1 @8
-end 2
+  next -1 "}" @9
+next 1 @10
+end 0
 == skip
 init 0
 next 0 object - @0
 enter 0 @1
   next 0 number "a" @6
-  next -1 @8
-next -1 @8
-end 2
+  next -1 "}" @9
+next 1 @10
+end 0
 == random 1
 init 0
 next 0 object - @0
