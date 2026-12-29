@@ -86,7 +86,7 @@ end 0
 init 0
 next 0 "l0" @3
 attr -1 @4
-value 0 "" @206
+value 0 "" @4
 next 1 @206
 end 0
 == skip
@@ -286,8 +286,8 @@ end 0
 init 0
 next 0 "l0" @3
 attr -1 @4
-value 0 "" @206
-enter -1 @206
+value 0 "" @4
+enter -1 @4
 next 1 @206
 end 0
 == random 2

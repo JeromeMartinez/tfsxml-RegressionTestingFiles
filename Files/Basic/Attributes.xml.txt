@@ -22,7 +22,7 @@ attr 0 "name" "single quoted" @34
 attr 0 "empty" "" @43
 attr 0 "multi" "a\nb" @55
 attr -1 @56
-value 0 "\n  " @84
+value 0 "\n  " @59
 next 1 @85
 end 0
 == skip
@@ -66,8 +66,8 @@ attr 0 "name" "single quoted" @34
 attr 0 "empty" "" @43
 attr 0 "multi" "a\nb" @55
 attr -1 @56
-value 0 "\n  " @84
-enter -1 @84
+value 0 "\n  " @59
+enter -1 @59
 next 1 @85
 end 0
 == random 2

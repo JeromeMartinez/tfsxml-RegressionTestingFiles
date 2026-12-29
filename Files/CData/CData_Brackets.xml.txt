@@ -10,7 +10,7 @@ end 0
 init 0
 next 0 "a" @2
 attr -1 @3
-value 0 "<![CDATA[]]]]><![CDATA[>]]>" -> "]]>" @34
+value 0 "<![CDATA[]]]]><![CDATA[>]]>" -> "]]>" @30
 next 1 @34
 end 0
 == skip
@@ -39,8 +39,8 @@ end 0
 init 0
 next 0 "a" @2
 attr -1 @3
-value 0 "<![CDATA[]]]]><![CDATA[>]]>" -> "]]>" @34
-enter -1 @34
+value 0 "<![CDATA[]]]]><![CDATA[>]]>" -> "]]>" @30
+enter -1 @30
 next 1 @34
 end 0
 == random 2

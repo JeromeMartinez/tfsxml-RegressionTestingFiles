@@ -14,7 +14,7 @@ next 0 "!DOCTYPE doc [\n<!ELEMENT doc (#PCDATA)" @40
 next 0 "!ENTITY e \"x\"" @56
 next 0 "doc" @64
 attr -1 @65
-value 0 "&e;" @74
+value 0 "&e;" @68
 next 1 @75
 end 0
 == skip
@@ -57,8 +57,8 @@ next 0 "!ENTITY e \"x\"" @56
 attr -1 @56
 next 0 "doc" @64
 attr -1 @65
-value 0 "&e;" @74
-enter -1 @74
+value 0 "&e;" @68
+enter -1 @68
 text 1 @74
 end 1
 == random 2

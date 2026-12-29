@@ -12,7 +12,7 @@ init 0
 next 0 "?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?" @55
 next 0 "root" @60
 attr -1 @61
-value 0 "text" @72
+value 0 "text" @65
 next 1 @72
 end 0
 == skip

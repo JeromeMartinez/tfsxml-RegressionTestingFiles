@@ -198,7 +198,7 @@ attr 0 "xmlns" "urn:ebu:metadata-schema:ebucore" @135
 attr 0 "schema" "EBU_CORE_20171220.xsd" @166
 attr 0 "version" "1.8" @180
 attr -1 @181
-value 0 "\n  " @3012
+value 0 "\n  " @184
 next 1 @3013
 end 0
 == skip

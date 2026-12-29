@@ -19,7 +19,7 @@ next 0 "?xml version=\"1.0\"?" @21
 next 0 "?xml-stylesheet type=\"text/xsl\" href=\"style.xsl\"?" @73
 next 0 "root" @79
 attr -1 @80
-value 0 "" @116
+value 0 "" @80
 next 1 @117
 end 0
 == skip
@@ -74,8 +74,8 @@ next 0 "?xml-stylesheet type=\"text/xsl\" href=\"style.xsl\"?" @73
 attr -1 @73
 next 0 "root" @79
 attr -1 @80
-value 0 "" @116
-enter -1 @116
+value 0 "" @80
+enter -1 @80
 text 1 @116
 end 1
 == random 2

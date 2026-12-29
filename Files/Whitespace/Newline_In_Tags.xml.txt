@@ -12,7 +12,7 @@ init 0
 next 0 "a" @2
 attr 0 "x" "1" @10
 attr -1 @14
-value 0 "text" @23
+value 0 "text" @18
 next 1 @23
 end 0
 == skip
@@ -43,8 +43,8 @@ init 0
 next 0 "a" @2
 attr 0 "x" "1" @10
 attr -1 @14
-value 0 "text" @23
-enter -1 @23
+value 0 "text" @18
+enter -1 @18
 next 1 @23
 end 0
 == random 2

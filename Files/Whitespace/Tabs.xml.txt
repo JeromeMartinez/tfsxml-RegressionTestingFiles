@@ -15,7 +15,7 @@ end 0
 init 0
 next 0 "root" @5
 attr -1 @6
-value 0 "\t" @32
+value 0 "\t" @7
 next 1 @32
 end 0
 == skip
@@ -52,8 +52,8 @@ end 0
 init 0
 next 0 "root" @5
 attr -1 @6
-value 0 "\t" @32
-enter -1 @32
+value 0 "\t" @7
+enter -1 @7
 next 1 @32
 end 0
 == random 2

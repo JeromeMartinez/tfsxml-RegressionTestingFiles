@@ -40,7 +40,7 @@ init 0
 next 0 "?xml version=\"1.0\" encoding=\"UTF-8\"?" @38
 next 0 "HDRVividMeta" @52
 attr -1 @53
-value 0 "\n  " @366
+value 0 "\n  " @56
 next 1 @367
 end 0
 == skip

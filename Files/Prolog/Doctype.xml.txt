@@ -22,7 +22,7 @@ next 0 "?xml version=\"1.0\"?" @21
 next 0 "!DOCTYPE note SYSTEM \"note.dtd\"" @55
 next 0 "note" @61
 attr -1 @62
-value 0 "" @110
+value 0 "" @62
 next 1 @111
 end 0
 == skip
@@ -83,8 +83,8 @@ next 0 "!DOCTYPE note SYSTEM \"note.dtd\"" @55
 attr -1 @55
 next 0 "note" @61
 attr -1 @62
-value 0 "" @110
-enter -1 @110
+value 0 "" @62
+enter -1 @62
 text 1 @110
 end 1
 == random 2
@@ -100,8 +100,8 @@ attr -1 @62
 enter 0 @62
   next 0 "to" @65
   attr -1 @66
-  value 0 "Alex" @75
-  enter -1 @75
+  value 0 "Alex" @70
+  enter -1 @70
   next 0 "body" @80
   enter 0 @81
   value -1 @81

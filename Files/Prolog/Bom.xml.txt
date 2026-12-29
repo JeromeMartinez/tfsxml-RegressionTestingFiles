@@ -14,7 +14,7 @@ next 0 "?xml version=\"1.0\"?" @24
 next 0 "root" @30
 attr 0 "a" "1" @36
 attr -1 @37
-value 0 "x" @45
+value 0 "x" @38
 next 1 @46
 end 0
 == skip

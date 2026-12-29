@@ -10,7 +10,8 @@ end 10
 init 0
 next 0 "root" @5
 attr -1 @6
-value 1 @6
+value 0 "" @6
+next 1 @6
 end 15
 == skip
 init 0
@@ -38,7 +39,9 @@ end 10
 init 0
 next 0 "root" @5
 attr -1 @6
-value 1 @6
+value 0 "" @6
+enter -1 @6
+next 1 @6
 end 15
 == random 2
 init 0

@@ -34,7 +34,7 @@ next 0 "rdf:SphericalVideo" @19
 attr 0 "xmlns:rdf" "http://www.w3.org/1999/02/22-rdf-syntax-ns#" @75
 attr 0 "xmlns:GSpherical" "http://ns.google.com/videos/1.0/spherical/" @137
 attr -1 @138
-value 0 "\n" @462
+value 0 "\n" @139
 next 1 @462
 end 0
 == skip
@@ -112,8 +112,8 @@ next 0 "rdf:SphericalVideo" @19
 attr 0 "xmlns:rdf" "http://www.w3.org/1999/02/22-rdf-syntax-ns#" @75
 attr 0 "xmlns:GSpherical" "http://ns.google.com/videos/1.0/spherical/" @137
 attr -1 @138
-value 0 "\n" @462
-enter -1 @462
+value 0 "\n" @139
+enter -1 @139
 next 1 @462
 end 0
 == random 2
@@ -135,8 +135,8 @@ enter 0 @138
     next -1 "GSpherical:StitchingSoftware" @311
   next 0 "GSpherical:ProjectionType" @338
   attr -1 @339
-  value 0 "equirectangular" @382
-  enter -1 @382
+  value 0 "equirectangular" @354
+  enter -1 @354
   next 0 "GSpherical:StereoMode" @405
   next -1 "rdf:SphericalVideo" @462
 next 1 @462

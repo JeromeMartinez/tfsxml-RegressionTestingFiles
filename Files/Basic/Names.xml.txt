@@ -22,7 +22,7 @@ end 0
 init 0
 next 0 "ns:root-x.y_z1" @15
 attr -1 @16
-value 0 "" @73
+value 0 "" @16
 next 1 @73
 end 0
 == skip
@@ -72,8 +72,8 @@ end 0
 init 0
 next 0 "ns:root-x.y_z1" @15
 attr -1 @16
-value 0 "" @73
-enter -1 @73
+value 0 "" @16
+enter -1 @16
 next 1 @73
 end 0
 == random 2

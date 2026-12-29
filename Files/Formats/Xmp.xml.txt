@@ -60,7 +60,7 @@ next 0 "x:xmpmeta" @64
 attr 0 "xmlns:x" "adobe:ns:meta/" @89
 attr 0 "x:xmptk" "Hand made" @109
 attr -1 @110
-value 0 "\n " @678
+value 0 "\n " @112
 next 0 "?xpacket end=\"w\"?" @698
 next 1 @698
 end 0
