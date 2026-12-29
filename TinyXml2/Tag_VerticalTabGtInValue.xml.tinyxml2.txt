@@ -1,5 +1,0 @@
-next 0 "a"
-attr 0 "b" "x>y"
-enter 0
-  text 0 "t"
-  next -1 "a"

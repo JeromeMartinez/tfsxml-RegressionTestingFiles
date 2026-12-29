@@ -1,4 +1,0 @@
-next 0 "r"
-enter 0
-  text 0 "&#X41;\xF4\x90\x80\x80\xF7\xBF\xBF\xBF\xED\xA0\x80"
-  next -1 "r"

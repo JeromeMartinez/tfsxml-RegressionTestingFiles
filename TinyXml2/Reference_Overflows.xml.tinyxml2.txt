@@ -1,4 +1,0 @@
-next 0 "r"
-enter 0
-  text 0 "\xF7\xBF\xBF\xBFx"
-  next -1 "r"

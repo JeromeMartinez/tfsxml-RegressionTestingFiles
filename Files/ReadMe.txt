@@ -6,8 +6,6 @@ content, values are invented), they contain no third-party content.
 They are dedicated to the public domain (CC0 1.0).
 
 Each NAME.xml file has its expected trace in NAME.xml.txt.
-If tinyxml2 6.2.0 does not provide the same content (malformed content), its
-trace is in NAME.xml.tinyxml2.txt.
 Files must not be modified by tools changing line endings (see .gitattributes).
 
 Directories:

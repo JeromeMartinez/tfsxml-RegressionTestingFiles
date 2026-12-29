@@ -11,9 +11,6 @@ Streamable XML parser.
   `RegressionTest_TinyXml2` tool and as seed corpus for its fuzzing, see
   [TinyXml2/ReadMe.txt](TinyXml2/ReadMe.txt).
 
-In both directories, `NAME.xml.tinyxml2.txt` is the trace made from tinyxml2
-when it is different from the one of tfsxml (malformed content).
-
 All the files were written for the test suite, they contain no third-party
 content and are dedicated to the public domain (CC0 1.0).
 
