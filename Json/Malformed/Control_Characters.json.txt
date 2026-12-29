@@ -4,8 +4,8 @@ next 0 array - @0
 enter 0 @1
   next 0 string - @1
   value 0 string "a\nb\x01" @7
-  next -1 @8
-next -1 @8
+  next -1 "]" @8
+next 1 @8
 end 0
 == value
 init 0
@@ -13,16 +13,16 @@ next 0 array - @0
 enter 0 @1
   next 0 string - @1
   value 0 string "a\nb\x01" @7
-  next -1 @8
-next -1 @8
+  next -1 "]" @8
+next 1 @8
 end 0
 == skip
 init 0
 next 0 array - @0
 enter 0 @1
   next 0 string - @1
-  next -1 @8
-next -1 @8
+  next -1 "]" @8
+next 1 @8
 end 0
 == random 1
 init 0
@@ -32,18 +32,18 @@ enter 0 @1
   enter -1 @1
   value 0 string "a\nb\x01" @7
 leave 0 @8
-next -1 @8
+next 1 @8
 end 0
 == random 2
 init 0
 next 0 array - @0
 leave -1 @0
-next -1 @8
+next 1 @8
 end 0
 == random 3
 init 0
 next 0 array - @0
 value -1 @0
 value -1 @0
-next -1 @8
+next 1 @8
 end 0

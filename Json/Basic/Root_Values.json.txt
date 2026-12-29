@@ -1,0 +1,139 @@
+== tree
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 array "a" @5
+  enter 0 @6
+    next 0 number - @6
+    value 0 number "1" @7
+    next -1 "]" @8
+  next -1 "}" @9
+next 0 object - @10
+enter 0 @11
+  next 0 array "a" @15
+  enter 0 @16
+    next 0 number - @16
+    value 0 number "2" @17
+    next 0 string - @18
+    value 0 string "x" @21
+    next -1 "]" @22
+  next -1 "}" @23
+next 0 array - @25
+enter 0 @26
+  next -1 "]" @27
+next 0 string - @27
+value 0 string "b" @30
+next 0 number - @31
+value 0 number "3" @32
+next 0 null - @33
+value 0 null "null" @37
+next 1 @38
+end 0
+== value
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 array "a" @5
+  value -1 @5
+  next -1 "}" @9
+next 0 object - @10
+enter 0 @11
+  next 0 array "a" @15
+  value -1 @15
+  next -1 "}" @23
+next 0 array - @25
+enter 0 @26
+  next -1 "]" @27
+next 0 string - @27
+value 0 string "b" @30
+next 0 number - @31
+value 0 number "3" @32
+next 0 null - @33
+value 0 null "null" @37
+next 1 @38
+end 0
+== skip
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 array "a" @5
+  next -1 "}" @9
+next 0 object - @10
+enter 0 @11
+  next 0 array "a" @15
+  next -1 "}" @23
+next 0 array - @25
+enter 0 @26
+  next -1 "]" @27
+next 0 string - @27
+next 0 number - @31
+next 0 null - @33
+next 1 @38
+end 0
+== random 1
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 array "a" @5
+  enter 0 @6
+    next 0 number - @6
+    enter -1 @6
+    value 0 number "1" @7
+    next -1 "]" @8
+leave 0 @9
+next 0 object - @10
+enter 0 @11
+  next 0 array "a" @15
+  leave 0 @23
+next 0 array - @25
+leave -1 @25
+next 0 string - @27
+enter -1 @27
+value 0 string "b" @30
+next 0 number - @31
+value 0 number "3" @32
+enter -1 @32
+next 0 null - @33
+value 0 null "null" @37
+value -1 @37
+next 1 @38
+end 0
+== random 2
+init 0
+next 0 object - @0
+leave -1 @0
+next 0 object - @10
+leave -1 @10
+next 0 array - @25
+leave -1 @25
+next 0 string - @27
+enter -1 @27
+value 0 string "b" @30
+next 0 number - @31
+leave -1 @31
+next 0 null - @33
+value 0 null "null" @37
+value -1 @37
+next 1 @38
+end 0
+== random 3
+init 0
+next 0 object - @0
+value -1 @0
+value -1 @0
+next 0 object - @10
+value -1 @10
+value -1 @10
+next 0 array - @25
+enter 0 @26
+  next -1 "]" @27
+next 0 string - @27
+enter -1 @27
+next 0 number - @31
+value 0 number "3" @32
+value -1 @32
+next 0 null - @33
+value 0 null "null" @37
+value -1 @37
+next 1 @38
+end 0

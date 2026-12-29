@@ -4,8 +4,8 @@ next 0 object - @0
 enter 0 @1
   next 0 number "a\\u0062\\\"c" -> "ab\"c" @14
   value 0 number "1" @15
-  next -1 @16
-next -1 @16
+  next -1 "}" @16
+next 1 @16
 end 0
 == value
 init 0
@@ -13,16 +13,16 @@ next 0 object - @0
 enter 0 @1
   next 0 number "a\\u0062\\\"c" -> "ab\"c" @14
   value 0 number "1" @15
-  next -1 @16
-next -1 @16
+  next -1 "}" @16
+next 1 @16
 end 0
 == skip
 init 0
 next 0 object - @0
 enter 0 @1
   next 0 number "a\\u0062\\\"c" -> "ab\"c" @14
-  next -1 @16
-next -1 @16
+  next -1 "}" @16
+next 1 @16
 end 0
 == random 1
 init 0
@@ -32,18 +32,18 @@ enter 0 @1
   enter -1 @14
   value 0 number "1" @15
 leave 0 @16
-next -1 @16
+next 1 @16
 end 0
 == random 2
 init 0
 next 0 object - @0
 leave -1 @0
-next -1 @16
+next 1 @16
 end 0
 == random 3
 init 0
 next 0 object - @0
 value -1 @0
 value -1 @0
-next -1 @16
+next 1 @16
 end 0

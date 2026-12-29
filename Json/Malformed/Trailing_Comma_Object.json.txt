@@ -32,18 +32,18 @@ enter 0 @1
   enter -1 @6
   value 0 number "1" @7
 leave 0 @9
-next -1 @9
-end 1
+next 1 @10
+end 0
 == random 2
 init 0
 next 0 object - @0
 leave -1 @0
-next -1 @9
-end 1
+next 1 @10
+end 0
 == random 3
 init 0
 next 0 object - @0
 value -1 @0
 value -1 @0
-next -1 @9
-end 1
+next 1 @10
+end 0

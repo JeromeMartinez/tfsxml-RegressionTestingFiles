@@ -8,8 +8,8 @@ enter 0 @1
   value 0 string "{\\\"c\\\":[" -> "{\"c\":[" @28
   next 0 string "d" @33
   value 0 string "'<>/" @39
-  next -1 @40
-next -1 @40
+  next -1 "}" @40
+next 1 @40
 end 0
 == value
 init 0
@@ -21,8 +21,8 @@ enter 0 @1
   value 0 string "{\\\"c\\\":[" -> "{\"c\":[" @28
   next 0 string "d" @33
   value 0 string "'<>/" @39
-  next -1 @40
-next -1 @40
+  next -1 "}" @40
+next 1 @40
 end 0
 == skip
 init 0
@@ -31,8 +31,8 @@ enter 0 @1
   next 0 string "a{[" @7
   next 0 string "b,:" @18
   next 0 string "d" @33
-  next -1 @40
-next -1 @40
+  next -1 "}" @40
+next 1 @40
 end 0
 == random 1
 init 0
@@ -42,18 +42,18 @@ enter 0 @1
   enter -1 @7
   value 0 string "]}" @11
 leave 0 @40
-next -1 @40
+next 1 @40
 end 0
 == random 2
 init 0
 next 0 object - @0
 leave -1 @0
-next -1 @40
+next 1 @40
 end 0
 == random 3
 init 0
 next 0 object - @0
 value -1 @0
 value -1 @0
-next -1 @40
+next 1 @40
 end 0

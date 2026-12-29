@@ -16,8 +16,8 @@ enter 0 @1
   value 0 string "\\udc00\\ud800" -> "\xEF\xBF\xBD\xEF\xBF\xBD" @55
   next 0 string - @56
   value 0 string "\\ud800\\u0041" -> "\xEF\xBF\xBDA" @70
-  next -1 @71
-next -1 @71
+  next -1 "]" @71
+next 1 @71
 end 0
 == value
 init 0
@@ -37,8 +37,8 @@ enter 0 @1
   value 0 string "\\udc00\\ud800" -> "\xEF\xBF\xBD\xEF\xBF\xBD" @55
   next 0 string - @56
   value 0 string "\\ud800\\u0041" -> "\xEF\xBF\xBDA" @70
-  next -1 @71
-next -1 @71
+  next -1 "]" @71
+next 1 @71
 end 0
 == skip
 init 0
@@ -51,8 +51,8 @@ enter 0 @1
   next 0 string - @31
   next 0 string - @41
   next 0 string - @56
-  next -1 @71
-next -1 @71
+  next -1 "]" @71
+next 1 @71
 end 0
 == random 1
 init 0
@@ -62,18 +62,18 @@ enter 0 @1
   enter -1 @1
   value 0 string "\\x" @5
 leave 0 @71
-next -1 @71
+next 1 @71
 end 0
 == random 2
 init 0
 next 0 array - @0
 leave -1 @0
-next -1 @71
+next 1 @71
 end 0
 == random 3
 init 0
 next 0 array - @0
 value -1 @0
 value -1 @0
-next -1 @71
+next 1 @71
 end 0

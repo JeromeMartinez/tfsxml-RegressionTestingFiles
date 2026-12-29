@@ -4,26 +4,40 @@ next 0 object - @0
 enter 0 @1
   next 0 number "a" @5
   value 0 number "1" @6
-  next -1 @7
-next -1 @7
-end 8
+  next -1 "}" @7
+next 0 object - @8
+enter 0 @9
+  next 0 number "b" @13
+  value 0 number "2" @14
+  next -1 "}" @15
+next 1 @15
+end 0
 == value
 init 0
 next 0 object - @0
 enter 0 @1
   next 0 number "a" @5
   value 0 number "1" @6
-  next -1 @7
-next -1 @7
-end 8
+  next -1 "}" @7
+next 0 object - @8
+enter 0 @9
+  next 0 number "b" @13
+  value 0 number "2" @14
+  next -1 "}" @15
+next 1 @15
+end 0
 == skip
 init 0
 next 0 object - @0
 enter 0 @1
   next 0 number "a" @5
-  next -1 @7
-next -1 @7
-end 8
+  next -1 "}" @7
+next 0 object - @8
+enter 0 @9
+  next 0 number "b" @13
+  next -1 "}" @15
+next 1 @15
+end 0
 == random 1
 init 0
 next 0 object - @0
@@ -32,18 +46,28 @@ enter 0 @1
   enter -1 @5
   value 0 number "1" @6
 leave 0 @7
-next -1 @7
-end 8
+next 0 object - @8
+enter 0 @9
+  next 0 number "b" @13
+  enter -1 @13
+  next -1 "}" @15
+next 1 @15
+end 0
 == random 2
 init 0
 next 0 object - @0
 leave -1 @0
-next -1 @7
-end 8
+next 0 object - @8
+leave -1 @8
+next 1 @15
+end 0
 == random 3
 init 0
 next 0 object - @0
 value -1 @0
 value -1 @0
-next -1 @7
-end 8
+next 0 object - @8
+value -1 @8
+value -1 @8
+next 1 @15
+end 0
