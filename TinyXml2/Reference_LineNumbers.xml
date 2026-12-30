@@ -1,0 +1,48 @@
+<r>
+<a>b &amp; c
+d</a>
+<a>&lt;b&gt;
+
+c
+</a>
+<a>b&#10;c</a>
+<a>b&#xA;c &amp; d
+e</a>
+<a>b &amp; c
+&#10;d</a>
+<a>&amp;
+bcd&e</a>
+<a>&amp;
+&#10;&b</a>
+<a>&#
+#65;</a>
+<a>&#x
+x41;</a>
+<a>&#
+#233;</a>
+<a>&#
+#;b</a>
+<a>
+
+b &amp;
+cd
+e</a>
+<a b="c &quot;d
+e
+f" g="&#10;h"
+ i="&#xa;" j="&lt;
+kl&m"
+n="o"/>
+<a
+b
+=
+"c"
+d="e"/>
+<a>&amp;&amp;&amp;&amp;
+b<![CDATA[c
+]]>d
+e<!-- f
+ -->g &gt;
+h</a>
+<b/>
+</r>

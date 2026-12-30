@@ -1,0 +1,209 @@
+#### mode 0
+result=0 error=0,0,"XML_SUCCESS",0 bom=0
+str="Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0"
+document (null) line=1 ids=-1,1,1,-1,-1,01
+  element "r" line=1 ids=0,2,34,-1,-1,01 closing=0 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=2,34,-1,-1,-1,-1,34,34,-1,2
+  missing=1300
+    element "a" line=2 ids=1,3,3,-1,4,01 closing=0 text="b & c\x0Ad" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,4,-1,4,-1,-1,-1
+  missing=1300
+      text "b & c\x0Ad" line=2 ids=2,-1,-1,-1,-1,11
+    element "a" line=4 ids=1,5,5,2,6,01 closing=0 text="<b>\x0A\x0Ac\x0A" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,6,2,6,2,-1,-1
+  missing=1300
+      text "<b>\x0A\x0Ac\x0A" line=4 ids=4,-1,-1,-1,-1,11
+    element "a" line=8 ids=1,7,7,4,8,01 closing=0 text="b\x0Ac" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,8,4,8,4,-1,-1
+  missing=1300
+      text "b\x0Ac" line=8 ids=6,-1,-1,-1,-1,11
+    element "a" line=9 ids=1,9,9,6,10,01 closing=0 text="b\x0Ac & d\x0Ae" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,10,6,10,6,-1,-1
+  missing=1300
+      text "b\x0Ac & d\x0Ae" line=9 ids=8,-1,-1,-1,-1,11
+    element "a" line=11 ids=1,11,11,8,12,01 closing=0 text="b & c\x0A\x0Ad" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,12,8,12,8,-1,-1
+  missing=1300
+      text "b & c\x0A\x0Ad" line=11 ids=10,-1,-1,-1,-1,11
+    element "a" line=13 ids=1,13,13,10,14,01 closing=0 text="&\x0Abcd\x0Ae" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,14,10,14,10,-1,-1
+  missing=1300
+      text "&\x0Abcd\x0Ae" line=13 ids=12,-1,-1,-1,-1,11
+    element "a" line=15 ids=1,15,15,12,16,01 closing=0 text="&\x0A\x0Apb" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,16,12,16,12,-1,-1
+  missing=1300
+      text "&\x0A\x0Apb" line=15 ids=14,-1,-1,-1,-1,11
+    element "a" line=17 ids=1,17,17,14,18,01 closing=0 text="A" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,18,14,18,14,-1,-1
+  missing=1300
+      text "A" line=17 ids=16,-1,-1,-1,-1,11
+    element "a" line=19 ids=1,19,19,16,20,01 closing=0 text="A" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,20,16,20,16,-1,-1
+  missing=1300
+      text "A" line=19 ids=18,-1,-1,-1,-1,11
+    element "a" line=21 ids=1,21,21,18,22,01 closing=0 text="\xC3\xA9" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,22,18,22,18,-1,-1
+  missing=1300
+      text "\xC3\xA9" line=21 ids=20,-1,-1,-1,-1,11
+    element "a" line=23 ids=1,23,23,20,24,01 closing=0 text="" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,24,20,24,20,-1,-1
+  missing=1300
+      text "" line=23 ids=22,-1,-1,-1,-1,11
+    element "a" line=25 ids=1,25,25,22,26,01 closing=0 text="\x0A\x0Ab &\x0Ac\x0Ad\x0Ae" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,26,22,26,22,-1,-1
+  missing=1300
+      text "\x0A\x0Ab &\x0Ac\x0Ad\x0Ae" line=27 ids=24,-1,-1,-1,-1,11
+    element "a" line=30 ids=1,-1,-1,24,27,11 closing=1 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=-1,-1,27,24,27,24,-1,-1
+  @"b"="c \"d\x0Ae\x0Af" line=30 values=0,0,0,0,0,0 find=0 attr=110 query=2,3,01,5,1
+  @"g"="\x0Ah" line=32 values=0,0,0,0,0,0 find=1 attr=110 query=2,3,01,5,1
+  @"i"="\x0A" line=33 values=0,0,0,0,0,0 find=2 attr=110 query=2,3,01,5,1
+  @"j"="<\x0Akl\x0Am" line=33 values=0,0,0,0,0,0 find=3 attr=110 query=2,3,01,5,1
+  @"n"="o" line=35 values=0,0,0,0,0,0 find=4 attr=110 query=2,3,01,5,1
+  missing=1300
+    element "a" line=36 ids=1,-1,-1,26,28,11 closing=1 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=-1,-1,28,26,28,26,-1,-1
+  @"b"="c" line=37 values=0,0,0,0,0,0 find=0 attr=110 query=2,3,01,5,1
+  @"d"="e" line=40 values=0,0,0,0,0,0 find=1 attr=110 query=2,3,01,5,1
+  missing=1300
+    element "a" line=41 ids=1,29,33,27,34,01 closing=0 text="&&&&\x0Ab" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,34,27,-1,27,-1,-1
+  missing=1300
+      text "&&&&\x0Ab" line=41 ids=28,-1,-1,-1,30,11
+      cdata "c\x0A" line=42 ids=28,-1,-1,29,31,11
+      text "d\x0Ae" line=43 ids=28,-1,-1,30,32,11
+      comment " f\x0A " line=44 ids=28,-1,-1,31,33,11
+      text "g >\x0Ah" line=45 ids=28,-1,-1,32,-1,11
+    element "b" line=47 ids=1,-1,-1,28,-1,11 closing=1 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=-1,-1,-1,28,-1,-1,-1,-1
+  missing=1300
+root=1
+print 405 "<r>\x0A    <a>b &amp; c\x0Ad</a>\x0A    <a>&lt;b&gt;\x0A\x0Ac\x0A</a>\x0A    <a>b\x0Ac</a>\x0A    <a>b\x0Ac &amp; d\x0Ae</a>\x0A    <a>b &amp; c\x0A\x0Ad</a>\x0A    <a>&amp;\x0Abcd\x0Ae</a>\x0A    <a>&amp;\x0A\x0Apb</a>\x0A    <a>A</a>\x0A    <a>A</a>\x0A    <a>\xC3\xA9</a>\x0A    <a></a>\x0A    <a>\x0A\x0Ab &amp;\x0Ac\x0Ad\x0Ae</a>\x0A    <a b=\"c &quot;d\x0Ae\x0Af\" g=\"\x0Ah\" i=\"\x0A\" j=\"&lt;\x0Akl\x0Am\" n=\"o\"/>\x0A    <a b=\"c\" d=\"e\"/>\x0A    <a>&amp;&amp;&amp;&amp;\x0Ab<![CDATA[c\x0A]]>d\x0Ae<!-- f\x0A -->g &gt;\x0Ah</a>\x0A    <b/>\x0A</r>\x0A"
+compact 323 "<r><a>b &amp; c\x0Ad</a><a>&lt;b&gt;\x0A\x0Ac\x0A</a><a>b\x0Ac</a><a>b\x0Ac &amp; d\x0Ae</a><a>b &amp; c\x0A\x0Ad</a><a>&amp;\x0Abcd\x0Ae</a><a>&amp;\x0A\x0Apb</a><a>A</a><a>A</a><a>\xC3\xA9</a><a></a><a>\x0A\x0Ab &amp;\x0Ac\x0Ad\x0Ae</a><a b=\"c &quot;d\x0Ae\x0Af\" g=\"\x0Ah\" i=\"\x0A\" j=\"&lt;\x0Akl\x0Am\" n=\"o\"/><a b=\"c\" d=\"e\"/><a>&amp;&amp;&amp;&amp;\x0Ab<![CDATA[c\x0A]]>d\x0Ae<!-- f\x0A -->g &gt;\x0Ah</a><b/></r>"
+root 405 "<r>\x0A    <a>b &amp; c\x0Ad</a>\x0A    <a>&lt;b&gt;\x0A\x0Ac\x0A</a>\x0A    <a>b\x0Ac</a>\x0A    <a>b\x0Ac &amp; d\x0Ae</a>\x0A    <a>b &amp; c\x0A\x0Ad</a>\x0A    <a>&amp;\x0Abcd\x0Ae</a>\x0A    <a>&amp;\x0A\x0Apb</a>\x0A    <a>A</a>\x0A    <a>A</a>\x0A    <a>\xC3\xA9</a>\x0A    <a></a>\x0A    <a>\x0A\x0Ab &amp;\x0Ac\x0Ad\x0Ae</a>\x0A    <a b=\"c &quot;d\x0Ae\x0Af\" g=\"\x0Ah\" i=\"\x0A\" j=\"&lt;\x0Akl\x0Am\" n=\"o\"/>\x0A    <a b=\"c\" d=\"e\"/>\x0A    <a>&amp;&amp;&amp;&amp;\x0Ab<![CDATA[c\x0A]]>d\x0Ae<!-- f\x0A -->g &gt;\x0Ah</a>\x0A    <b/>\x0A</r>\x0A"
+root_depth 548 "        <r>\x0A            <a>b &amp; c\x0Ad</a>\x0A            <a>&lt;b&gt;\x0A\x0Ac\x0A</a>\x0A            <a>b\x0Ac</a>\x0A            <a>b\x0Ac &amp; d\x0Ae</a>\x0A            <a>b &amp; c\x0A\x0Ad</a>\x0A            <a>&amp;\x0Abcd\x0Ae</a>\x0A            <a>&amp;\x0A\x0Apb</a>\x0A            <a>A</a>\x0A            <a>A</a>\x0A            <a>\xC3\xA9</a>\x0A            <a></a>\x0A            <a>\x0A\x0Ab &amp;\x0Ac\x0Ad\x0Ae</a>\x0A            <a b=\"c &quot;d\x0Ae\x0Af\" g=\"\x0Ah\" i=\"\x0A\" j=\"&lt;\x0Akl\x0Am\" n=\"o\"/>\x0A            <a b=\"c\" d=\"e\"/>\x0A            <a>&amp;&amp;&amp;&amp;\x0Ab<![CDATA[c\x0A]]>d\x0Ae<!-- f\x0A -->g &gt;\x0Ah</a>\x0A            <b/>\x0A        </r>"
+child 19 "<a>b &amp; c\x0Ad</a>"
+clear=0,"Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0",1
+#### mode 1: same as mode 0
+#### mode 2: same as mode 0
+#### mode 3
+result=0 error=0,0,"XML_SUCCESS",0 bom=0
+str="Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0"
+document (null) line=1 ids=-1,1,1,-1,-1,01
+  element "r" line=1 ids=0,2,34,-1,-1,01 closing=0 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=2,34,-1,-1,-1,-1,34,34,-1,2
+  missing=1300
+    element "a" line=2 ids=1,3,3,-1,4,01 closing=0 text="b &amp; c\x0Ad" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,4,-1,4,-1,-1,-1
+  missing=1300
+      text "b &amp; c\x0Ad" line=2 ids=2,-1,-1,-1,-1,11
+    element "a" line=4 ids=1,5,5,2,6,01 closing=0 text="&lt;b&gt;\x0A\x0Ac\x0A" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,6,2,6,2,-1,-1
+  missing=1300
+      text "&lt;b&gt;\x0A\x0Ac\x0A" line=4 ids=4,-1,-1,-1,-1,11
+    element "a" line=8 ids=1,7,7,4,8,01 closing=0 text="b&#10;c" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,8,4,8,4,-1,-1
+  missing=1300
+      text "b&#10;c" line=8 ids=6,-1,-1,-1,-1,11
+    element "a" line=9 ids=1,9,9,6,10,01 closing=0 text="b&#xA;c &amp; d\x0Ae" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,10,6,10,6,-1,-1
+  missing=1300
+      text "b&#xA;c &amp; d\x0Ae" line=9 ids=8,-1,-1,-1,-1,11
+    element "a" line=11 ids=1,11,11,8,12,01 closing=0 text="b &amp; c\x0A&#10;d" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,12,8,12,8,-1,-1
+  missing=1300
+      text "b &amp; c\x0A&#10;d" line=11 ids=10,-1,-1,-1,-1,11
+    element "a" line=13 ids=1,13,13,10,14,01 closing=0 text="&amp;\x0Abcd&e" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,14,10,14,10,-1,-1
+  missing=1300
+      text "&amp;\x0Abcd&e" line=13 ids=12,-1,-1,-1,-1,11
+    element "a" line=15 ids=1,15,15,12,16,01 closing=0 text="&amp;\x0A&#10;&b" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,16,12,16,12,-1,-1
+  missing=1300
+      text "&amp;\x0A&#10;&b" line=15 ids=14,-1,-1,-1,-1,11
+    element "a" line=17 ids=1,17,17,14,18,01 closing=0 text="&#\x0A#65;" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,18,14,18,14,-1,-1
+  missing=1300
+      text "&#\x0A#65;" line=17 ids=16,-1,-1,-1,-1,11
+    element "a" line=19 ids=1,19,19,16,20,01 closing=0 text="&#x\x0Ax41;" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,20,16,20,16,-1,-1
+  missing=1300
+      text "&#x\x0Ax41;" line=19 ids=18,-1,-1,-1,-1,11
+    element "a" line=21 ids=1,21,21,18,22,01 closing=0 text="&#\x0A#233;" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,22,18,22,18,-1,-1
+  missing=1300
+      text "&#\x0A#233;" line=21 ids=20,-1,-1,-1,-1,11
+    element "a" line=23 ids=1,23,23,20,24,01 closing=0 text="&#\x0A#;b" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,24,20,24,20,-1,-1
+  missing=1300
+      text "&#\x0A#;b" line=23 ids=22,-1,-1,-1,-1,11
+    element "a" line=25 ids=1,25,25,22,26,01 closing=0 text="\x0A\x0Ab &amp;\x0Ac\x0Ad\x0Ae" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,26,22,26,22,-1,-1
+  missing=1300
+      text "\x0A\x0Ab &amp;\x0Ac\x0Ad\x0Ae" line=27 ids=24,-1,-1,-1,-1,11
+    element "a" line=30 ids=1,-1,-1,24,27,11 closing=1 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=-1,-1,27,24,27,24,-1,-1
+  @"b"="c &quot;d\x0Ae\x0Af" line=30 values=0,0,0,0,0,0 find=0 attr=110 query=2,3,01,5,1
+  @"g"="&#10;h" line=32 values=0,0,0,0,0,0 find=1 attr=110 query=2,3,01,5,1
+  @"i"="&#xa;" line=33 values=0,0,0,0,0,0 find=2 attr=110 query=2,3,01,5,1
+  @"j"="&lt;\x0Akl&m" line=33 values=0,0,0,0,0,0 find=3 attr=110 query=2,3,01,5,1
+  @"n"="o" line=35 values=0,0,0,0,0,0 find=4 attr=110 query=2,3,01,5,1
+  missing=1300
+    element "a" line=36 ids=1,-1,-1,26,28,11 closing=1 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=-1,-1,28,26,28,26,-1,-1
+  @"b"="c" line=37 values=0,0,0,0,0,0 find=0 attr=110 query=2,3,01,5,1
+  @"d"="e" line=40 values=0,0,0,0,0,0 find=1 attr=110 query=2,3,01,5,1
+  missing=1300
+    element "a" line=41 ids=1,29,33,27,34,01 closing=0 text="&amp;&amp;&amp;&amp;\x0Ab" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,34,27,-1,27,-1,-1
+  missing=1300
+      text "&amp;&amp;&amp;&amp;\x0Ab" line=41 ids=28,-1,-1,-1,30,11
+      cdata "c\x0A" line=42 ids=28,-1,-1,29,31,11
+      text "d\x0Ae" line=43 ids=28,-1,-1,30,32,11
+      comment " f\x0A " line=44 ids=28,-1,-1,31,33,11
+      text "g &gt;\x0Ah" line=45 ids=28,-1,-1,32,-1,11
+    element "b" line=47 ids=1,-1,-1,28,-1,11 closing=1 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=-1,-1,-1,28,-1,-1,-1,-1
+  missing=1300
+root=1
+print 253 "<r>\x0A    <a></a>\x0A    <a></a>\x0A    <a></a>\x0A    <a></a>\x0A    <a></a>\x0A    <a></a>\x0A    <a></a>\x0A    <a></a>\x0A    <a></a>\x0A    <a></a>\x0A    <a></a>\x0A    <a></a>\x0A    <a b=\"\" g=\"\" i=\"\" j=\"\" n=\"\"/>\x0A    <a b=\"\" d=\"\"/>\x0A    <a><![CDATA[c\x0A]]><!-- f\x0A --></a>\x0A    <b/>\x0A</r>\x0A"
+compact 171 "<r><a></a><a></a><a></a><a></a><a></a><a></a><a></a><a></a><a></a><a></a><a></a><a></a><a b=\"\" g=\"\" i=\"\" j=\"\" n=\"\"/><a b=\"\" d=\"\"/><a><![CDATA[c\x0A]]><!-- f\x0A --></a><b/></r>"
+root 566 "<r>\x0A    <a>b &amp;amp; c\x0Ad</a>\x0A    <a>&amp;lt;b&amp;gt;\x0A\x0Ac\x0A</a>\x0A    <a>b&amp;#10;c</a>\x0A    <a>b&amp;#xA;c &amp;amp; d\x0Ae</a>\x0A    <a>b &amp;amp; c\x0A&amp;#10;d</a>\x0A    <a>&amp;amp;\x0Abcd&amp;e</a>\x0A    <a>&amp;amp;\x0A&amp;#10;&amp;b</a>\x0A    <a>&amp;#\x0A#65;</a>\x0A    <a>&amp;#x\x0Ax41;</a>\x0A    <a>&amp;#\x0A#233;</a>\x0A    <a>&amp;#\x0A#;b</a>\x0A    <a>\x0A\x0Ab &amp;amp;\x0Ac\x0Ad\x0Ae</a>\x0A    <a b=\"c &amp;quot;d\x0Ae\x0Af\" g=\"&amp;#10;h\" i=\"&amp;#xa;\" j=\"&amp;lt;\x0Akl&amp;m\" n=\"o\"/>\x0A    <a b=\"c\" d=\"e\"/>\x0A    <a>&amp;amp;&amp;amp;&amp;amp;&amp;amp;\x0Ab<![CDATA[c\x0A]]>d\x0Ae<!-- f\x0A -->g &amp;gt;\x0Ah</a>\x0A    <b/>\x0A</r>\x0A"
+root_depth 709 "        <r>\x0A            <a>b &amp;amp; c\x0Ad</a>\x0A            <a>&amp;lt;b&amp;gt;\x0A\x0Ac\x0A</a>\x0A            <a>b&amp;#10;c</a>\x0A            <a>b&amp;#xA;c &amp;amp; d\x0Ae</a>\x0A            <a>b &amp;amp; c\x0A&amp;#10;d</a>\x0A            <a>&amp;amp;\x0Abcd&amp;e</a>\x0A            <a>&amp;amp;\x0A&amp;#10;&amp;b</a>\x0A            <a>&amp;#\x0A#65;</a>\x0A            <a>&amp;#x\x0Ax41;</a>\x0A            <a>&amp;#\x0A#233;</a>\x0A            <a>&amp;#\x0A#;b</a>\x0A            <a>\x0A\x0Ab &amp;amp;\x0Ac\x0Ad\x0Ae</a>\x0A            <a b=\"c &amp;quot;d\x0Ae\x0Af\" g=\"&amp;#10;h\" i=\"&amp;#xa;\" j=\"&amp;lt;\x0Akl&amp;m\" n=\"o\"/>\x0A            <a b=\"c\" d=\"e\"/>\x0A            <a>&amp;amp;&amp;amp;&amp;amp;&amp;amp;\x0Ab<![CDATA[c\x0A]]>d\x0Ae<!-- f\x0A -->g &amp;gt;\x0Ah</a>\x0A            <b/>\x0A        </r>"
+child 23 "<a>b &amp;amp; c\x0Ad</a>"
+clear=0,"Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0",1
+#### mode 4
+result=0 error=0,0,"XML_SUCCESS",0 bom=0
+str="Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0"
+document (null) line=1 ids=-1,1,1,-1,-1,01
+  element "r" line=1 ids=0,2,34,-1,-1,01 closing=0 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=2,34,-1,-1,-1,-1,34,34,-1,2
+  missing=1300
+    element "a" line=2 ids=1,3,3,-1,4,01 closing=0 text="b & c d" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,4,-1,4,-1,-1,-1
+  missing=1300
+      text "b & c d" line=2 ids=2,-1,-1,-1,-1,11
+    element "a" line=4 ids=1,5,5,2,6,01 closing=0 text="<b> c" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,6,2,6,2,-1,-1
+  missing=1300
+      text "<b> c" line=4 ids=4,-1,-1,-1,-1,11
+    element "a" line=8 ids=1,7,7,4,8,01 closing=0 text="b c" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,8,4,8,4,-1,-1
+  missing=1300
+      text "b c" line=8 ids=6,-1,-1,-1,-1,11
+    element "a" line=9 ids=1,9,9,6,10,01 closing=0 text="b c & d e" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,10,6,10,6,-1,-1
+  missing=1300
+      text "b c & d e" line=9 ids=8,-1,-1,-1,-1,11
+    element "a" line=11 ids=1,11,11,8,12,01 closing=0 text="b & c d" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,12,8,12,8,-1,-1
+  missing=1300
+      text "b & c d" line=11 ids=10,-1,-1,-1,-1,11
+    element "a" line=13 ids=1,13,13,10,14,01 closing=0 text="& bcd e" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,14,10,14,10,-1,-1
+  missing=1300
+      text "& bcd e" line=13 ids=12,-1,-1,-1,-1,11
+    element "a" line=15 ids=1,15,15,12,16,01 closing=0 text="& pb" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,16,12,16,12,-1,-1
+  missing=1300
+      text "& pb" line=15 ids=14,-1,-1,-1,-1,11
+    element "a" line=17 ids=1,17,17,14,18,01 closing=0 text="A" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,18,14,18,14,-1,-1
+  missing=1300
+      text "A" line=17 ids=16,-1,-1,-1,-1,11
+    element "a" line=19 ids=1,19,19,16,20,01 closing=0 text="A" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,20,16,20,16,-1,-1
+  missing=1300
+      text "A" line=19 ids=18,-1,-1,-1,-1,11
+    element "a" line=21 ids=1,21,21,18,22,01 closing=0 text="\xC3\xA9" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,22,18,22,18,-1,-1
+  missing=1300
+      text "\xC3\xA9" line=21 ids=20,-1,-1,-1,-1,11
+    element "a" line=23 ids=1,23,23,20,24,01 closing=0 text="" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,24,20,24,20,-1,-1
+  missing=1300
+      text "" line=23 ids=22,-1,-1,-1,-1,11
+    element "a" line=25 ids=1,25,25,22,26,01 closing=0 text="b & c d e" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,26,22,26,22,-1,-1
+  missing=1300
+      text "b & c d e" line=27 ids=24,-1,-1,-1,-1,11
+    element "a" line=30 ids=1,-1,-1,24,27,11 closing=1 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=-1,-1,27,24,27,24,-1,-1
+  @"b"="c \"d\x0Ae\x0Af" line=30 values=0,0,0,0,0,0 find=0 attr=110 query=2,3,01,5,1
+  @"g"="\x0Ah" line=32 values=0,0,0,0,0,0 find=1 attr=110 query=2,3,01,5,1
+  @"i"="\x0A" line=33 values=0,0,0,0,0,0 find=2 attr=110 query=2,3,01,5,1
+  @"j"="<\x0Akl\x0Am" line=33 values=0,0,0,0,0,0 find=3 attr=110 query=2,3,01,5,1
+  @"n"="o" line=35 values=0,0,0,0,0,0 find=4 attr=110 query=2,3,01,5,1
+  missing=1300
+    element "a" line=36 ids=1,-1,-1,26,28,11 closing=1 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=-1,-1,28,26,28,26,-1,-1
+  @"b"="c" line=37 values=0,0,0,0,0,0 find=0 attr=110 query=2,3,01,5,1
+  @"d"="e" line=40 values=0,0,0,0,0,0 find=1 attr=110 query=2,3,01,5,1
+  missing=1300
+    element "a" line=41 ids=1,29,33,27,34,01 closing=0 text="&&&& b" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,34,27,-1,27,-1,-1
+  missing=1300
+      text "&&&& b" line=41 ids=28,-1,-1,-1,30,11
+      cdata "c\x0A" line=42 ids=28,-1,-1,29,31,11
+      text "d e" line=43 ids=28,-1,-1,30,32,11
+      comment " f\x0A " line=44 ids=28,-1,-1,31,33,11
+      text "g > h" line=45 ids=28,-1,-1,32,-1,11
+    element "b" line=47 ids=1,-1,-1,28,-1,11 closing=1 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=-1,-1,-1,28,-1,-1,-1,-1
+  missing=1300
+root=1
+print 399 "<r>\x0A    <a>b &amp; c d</a>\x0A    <a>&lt;b&gt; c</a>\x0A    <a>b c</a>\x0A    <a>b c &amp; d e</a>\x0A    <a>b &amp; c d</a>\x0A    <a>&amp; bcd e</a>\x0A    <a>&amp; pb</a>\x0A    <a>A</a>\x0A    <a>A</a>\x0A    <a>\xC3\xA9</a>\x0A    <a></a>\x0A    <a>b &amp; c d e</a>\x0A    <a b=\"c &quot;d\x0Ae\x0Af\" g=\"\x0Ah\" i=\"\x0A\" j=\"&lt;\x0Akl\x0Am\" n=\"o\"/>\x0A    <a b=\"c\" d=\"e\"/>\x0A    <a>&amp;&amp;&amp;&amp; b<![CDATA[c\x0A]]>d e<!-- f\x0A -->g &gt; h</a>\x0A    <b/>\x0A</r>\x0A"
+compact 317 "<r><a>b &amp; c d</a><a>&lt;b&gt; c</a><a>b c</a><a>b c &amp; d e</a><a>b &amp; c d</a><a>&amp; bcd e</a><a>&amp; pb</a><a>A</a><a>A</a><a>\xC3\xA9</a><a></a><a>b &amp; c d e</a><a b=\"c &quot;d\x0Ae\x0Af\" g=\"\x0Ah\" i=\"\x0A\" j=\"&lt;\x0Akl\x0Am\" n=\"o\"/><a b=\"c\" d=\"e\"/><a>&amp;&amp;&amp;&amp; b<![CDATA[c\x0A]]>d e<!-- f\x0A -->g &gt; h</a><b/></r>"
+root 399 "<r>\x0A    <a>b &amp; c d</a>\x0A    <a>&lt;b&gt; c</a>\x0A    <a>b c</a>\x0A    <a>b c &amp; d e</a>\x0A    <a>b &amp; c d</a>\x0A    <a>&amp; bcd e</a>\x0A    <a>&amp; pb</a>\x0A    <a>A</a>\x0A    <a>A</a>\x0A    <a>\xC3\xA9</a>\x0A    <a></a>\x0A    <a>b &amp; c d e</a>\x0A    <a b=\"c &quot;d\x0Ae\x0Af\" g=\"\x0Ah\" i=\"\x0A\" j=\"&lt;\x0Akl\x0Am\" n=\"o\"/>\x0A    <a b=\"c\" d=\"e\"/>\x0A    <a>&amp;&amp;&amp;&amp; b<![CDATA[c\x0A]]>d e<!-- f\x0A -->g &gt; h</a>\x0A    <b/>\x0A</r>\x0A"
+root_depth 542 "        <r>\x0A            <a>b &amp; c d</a>\x0A            <a>&lt;b&gt; c</a>\x0A            <a>b c</a>\x0A            <a>b c &amp; d e</a>\x0A            <a>b &amp; c d</a>\x0A            <a>&amp; bcd e</a>\x0A            <a>&amp; pb</a>\x0A            <a>A</a>\x0A            <a>A</a>\x0A            <a>\xC3\xA9</a>\x0A            <a></a>\x0A            <a>b &amp; c d e</a>\x0A            <a b=\"c &quot;d\x0Ae\x0Af\" g=\"\x0Ah\" i=\"\x0A\" j=\"&lt;\x0Akl\x0Am\" n=\"o\"/>\x0A            <a b=\"c\" d=\"e\"/>\x0A            <a>&amp;&amp;&amp;&amp; b<![CDATA[c\x0A]]>d e<!-- f\x0A -->g &gt; h</a>\x0A            <b/>\x0A        </r>"
+child 19 "<a>b &amp; c d</a>"
+clear=0,"Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0",1
