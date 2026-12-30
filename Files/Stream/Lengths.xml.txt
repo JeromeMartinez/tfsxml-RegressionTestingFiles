@@ -1,0 +1,770 @@
+== tree
+init 0
+next 0 "r" @2
+attr -1 @3
+enter 0 @3
+  next 0 "b" @17
+  attr -1 @18
+  enter 0 @18
+    next -1 "b" @29
+  next 0 "cd" @32
+  attr 0 "hijklmnopqrstuvwxyzabcdefgh" "cdefghijklmnopqrstuvwxyzabcdefghij" @97
+  attr 0 "b" "cd" @106
+  attr -1 @107
+  enter 0 @107
+    next -1 "cd" @126
+  next 0 "def" @164
+  attr 0 "ijklmnopqrstuvwxyzabcdefghijklmnopqrstuv" "defghijklm" @218
+  attr -1 @219
+  enter 0 @219
+    next -1 "def" @247
+  next 0 "efgh" @252
+  attr 0 "jklmnopqrstuv" "efghijklmnopqrstuvwxyzabcde" @296
+  attr -1 @297
+  enter 0 @297
+    next -1 "efgh" @332
+  next 0 "fghij" @353
+  attr -1 @355
+  enter -1 @355
+  next 0 "ghijkl" @362
+  attr 0 "lmnopqrstuvwxyzabcdefghijklmnopqrstuvwx" "ghijklmnopqrstuvwxyz" @425
+  attr 0 "b" "ghijkl" @436
+  attr -1 @437
+  enter 0 @437
+    next -1 "ghijkl" @449
+  next 0 "hijklmn" @494
+  attr 0 "mnopqrstuvwx" "hijklmnopqrstuvwxyzabcdefghijklmnopqr" @547
+  attr -1 @548
+  enter 0 @548
+    next -1 "hijklmn" @567
+  next 0 "ijklmnop" @576
+  attr 0 "nopqrstuvwxyzabcdefghijkl" "ijklmnopqrstu" @618
+  attr -1 @619
+  enter 0 @619
+    next -1 "ijklmnop" @646
+  next 0 "jklmnopqr" @674
+  attr -1 @675
+  enter 0 @675
+    next -1 "jklmnopqr" @711
+  next 0 "klmnopqrst" @722
+  attr 0 "pqrstuvwxyz" "klmnop" @743
+  attr 0 "b" "klmnopqrst" @762
+  attr -1 @764
+  enter -1 @764
+  next 0 "lmnopqrstuv" @816
+  attr 0 "qrstuvwxyzabcdefghijklmn" "lmnopqrstuvwxyzabcdefgh" @867
+  attr -1 @868
+  enter 0 @868
+    next -1 "lmnopqrstuv" @919
+  next 0 "mnopqrstuvwx" @932
+  attr 0 "rstuvwxyzabcdefghijklmnopqrstuvwxyzab" "mnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @1013
+  attr -1 @1014
+  enter 0 @1014
+    next -1 "mnopqrstuvwx" @1034
+  next 0 "nopqrstuvwxyz" @1069
+  attr -1 @1070
+  enter 0 @1070
+    next -1 "nopqrstuvwxyz" @1097
+  next 0 "opqrstuvwxyzab" @1112
+  attr 0 "tuvwxyzabcdefghijklmnop" "opqrstuvwxyzabcdefghijklmnopqrstu" @1172
+  attr 0 "b" "opqrstuvwxyzab" @1193
+  attr -1 @1194
+  enter 0 @1194
+    next -1 "opqrstuvwxyzab" @1229
+  next 0 "pqrstuvwxyzabcd" @1247
+  attr 0 "uvwxyzabcdefghijklmnopqrstuvwxyzabcd" "pqrstuvwx" @1296
+  attr -1 @1298
+  enter -1 @1298
+  next 0 "qrstuvwxyzabcdef" @1315
+  attr 0 "vwxyzabcd" "qrstuvwxyzabcdefghijklmnop" @1354
+  attr -1 @1355
+  enter 0 @1355
+    next -1 "qrstuvwxyzabcdef" @1406
+  next 0 "rstuvwxyzabcdefgh" @1448
+  attr -1 @1449
+  enter 0 @1449
+    next -1 "rstuvwxyzabcdefgh" @1508
+  next 0 "stuvwxyzabcdefghij" @1527
+  attr 0 "xyzabcdefghijklmnopqrstuvwxyzabcdef" "stuvwxyzabcdefghijk" @1585
+  attr 0 "b" "stuvwxyzabcdefghij" @1608
+  attr -1 @1609
+  enter 0 @1609
+    next -1 "stuvwxyzabcdefghij" @1637
+  next 0 "tuvwxyzabcdefghijkl" @1662
+  attr 0 "yzabcdef" "tuvwxyzabcdefghijklmnopqrstuvwxyzabc" @1710
+  attr -1 @1711
+  enter 0 @1711
+    next -1 "tuvwxyzabcdefghijkl" @1746
+  next 0 "uvwxyzabcdefghijklmn" @1767
+  attr 0 "zabcdefghijklmnopqrst" "uvwxyzabcdef" @1804
+  attr -1 @1806
+  enter -1 @1806
+  next 0 "vwxyzabcdefghijklmnop" @1855
+  attr -1 @1856
+  enter 0 @1856
+    next -1 "vwxyzabcdefghijklmnop" @1908
+  next 0 "wxyzabcdefghijklmnopqr" @1931
+  attr 0 "bcdefgh" "wxyza" @1947
+  attr 0 "b" "wxyzabcdefghijklmnopqr" @1978
+  attr -1 @1979
+  enter 0 @1979
+    next -1 "wxyzabcdefghijklmnopqr" @2038
+  next 0 "xyzabcdefghijklmnopqrst" @2070
+  attr 0 "cdefghijklmnopqrstuv" "xyzabcdefghijklmnopqrs" @2116
+  attr -1 @2117
+  enter 0 @2117
+    next -1 "xyzabcdefghijklmnopqrst" @2144
+  next 0 "yzabcdefghijklmnopqrstuv" @2169
+  attr 0 "defghijklmnopqrstuvwxyzabcdefghij" "yzabcdefghijklmnopqrstuvwxyzabcdefghijk" @2245
+  attr -1 @2246
+  enter 0 @2246
+    next -1 "yzabcdefghijklmnopqrstuv" @2282
+  next 0 "zabcdefghijklmnopqrstuvwx" @2338
+  attr -1 @2340
+  enter -1 @2340
+  next 0 "abcdefghijklmnopqrstuvwxyz" @2367
+  attr 0 "fghijklmnopqrstuvwx" "abcdefghijklmnopqrstuvwxyzabcdef" @2422
+  attr 0 "b" "abc" @2432
+  attr -1 @2433
+  enter 0 @2433
+    next -1 "abcdefghijklmnopqrstuvwxyz" @2484
+  next 0 "bcdefghijklmnopqrstuvwxyzab" @2523
+  attr 0 "ghijklmnopqrstuvwxyzabcdefghijkl" "bcdefghi" @2567
+  attr -1 @2568
+  enter 0 @2568
+    next -1 "bcdefghijklmnopqrstuvwxyzab" @2628
+  next 0 "cdefghijklmnopqrstuvwxyzabcd" @2657
+  attr 0 "hijkl" "cdefghijklmnopqrstuvwxyza" @2691
+  attr -1 @2692
+  enter 0 @2692
+    next -1 "cdefghijklmnopqrstuvwxyzabcd" @2759
+  next 0 "defghijklmnopqrstuvwxyzabcdef" @2822
+  attr -1 @2823
+  enter 0 @2823
+    next -1 "defghijklmnopqrstuvwxyzabcdef" @2858
+  next 0 "efghijklmnopqrstuvwxyzabcdefgh" @2889
+  attr 0 "jklmnopqrstuvwxyzabcdefghijklmn" "efghijklmnopqrstuv" @2942
+  attr 0 "b" "efghijk" @2954
+  attr -1 @2956
+  enter -1 @2956
+  next 0 "fghijklmnopqrstuvwxyzabcdefghij" @3002
+  attr 0 "klmn" "fghijklmnopqrstuvwxyzabcdefghijklmn" @3045
+  attr -1 @3046
+  enter 0 @3046
+    next -1 "fghijklmnopqrstuvwxyzabcdefghij" @3097
+  next 0 "ghijklmnopqrstuvwxyzabcdefghijkl" @3130
+  attr 0 "lmnopqrstuvwxyzab" "ghijklmnopq" @3162
+  attr -1 @3163
+  enter 0 @3163
+    next -1 "ghijklmnopqrstuvwxyzabcdefghijkl" @3222
+  next 0 "hijklmnopqrstuvwxyzabcdefghijklmn" @3292
+  attr -1 @3293
+  enter 0 @3293
+    next -1 "hijklmnopqrstuvwxyzabcdefghijklmn" @3361
+  next 0 "ijklmnopqrstuvwxyzabcdefghijklmnop" @3396
+  attr 0 "nop" "ijkl" @3407
+  attr 0 "b" "ijklmnopqrs" @3427
+  attr -1 @3428
+  enter 0 @3428
+    next -1 "ijklmnopqrstuvwxyzabcdefghijklmnop" @3503
+  next 0 "jklmnopqrstuvwxyzabcdefghijklmnopqr" @3556
+  attr 0 "opqrstuvwxyzabcd" "jklmnopqrstuvwxyzabcd" @3597
+  attr -1 @3599
+  enter -1 @3599
+  next 0 "klmnopqrstuvwxyzabcdefghijklmnopqrst" @3636
+  attr 0 "pqrstuvwxyzabcdefghijklmnopqr" "klmnopqrstuvwxyzabcdefghijklmnopqrstuv" @3707
+  attr -1 @3708
+  enter 0 @3708
+    next -1 "klmnopqrstuvwxyzabcdefghijklmnopqrst" @3760
+  next 0 "lmnopqrstuvwxyzabcdefghijklmnopqrstuv" @3837
+  attr -1 @3838
+  enter 0 @3838
+    next -1 "lmnopqrstuvwxyzabcdefghijklmnopqrstuv" @3897
+  next 0 "mnopqrstuvwxyzabcdefghijklmnopqrstuvwx" @3936
+  attr 0 "rstuvwxyzabcdef" "mnopqrstuvwxyzabcdefghijklmnopq" @3986
+  attr 0 "b" "mnopqrstuvwxyza" @4008
+  attr -1 @4009
+  enter 0 @4009
+    next -1 "mnopqrstuvwxyzabcdefghijklmnopqrstuvwx" @4076
+  next 0 "nopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @4136
+  attr 0 "stuvwxyzabcdefghijklmnopqrst" "nopqrst" @4175
+  attr -1 @4176
+  enter 0 @4176
+    next -1 "nopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @4252
+  next 0 "opqrstuvwxyzabcdefghijklmnopqrstuvwxyzab" @4293
+  attr 0 "t" "opqrstuvwxyzabcdefghijkl" @4322
+  attr -1 @4324
+  enter -1 @4324
+  next -1 "r" @4328
+next 1 @4328
+end 0
+== value
+init 0
+next 0 "r" @2
+attr -1 @3
+value 0 "\n           " @15
+next 1 @4328
+end 0
+== skip
+init 0
+next 0 "r" @2
+next 1 @4328
+end 0
+== enter
+init 0
+next 0 "r" @2
+enter 0 @3
+  next 0 "b" @17
+  enter 0 @18
+    next -1 "b" @29
+  next 0 "cd" @32
+  enter 0 @107
+    next -1 "cd" @126
+  next 0 "def" @164
+  enter 0 @219
+    next -1 "def" @247
+  next 0 "efgh" @252
+  enter 0 @297
+    next -1 "efgh" @332
+  next 0 "fghij" @353
+  enter -1 @355
+  next 0 "ghijkl" @362
+  enter 0 @437
+    next -1 "ghijkl" @449
+  next 0 "hijklmn" @494
+  enter 0 @548
+    next -1 "hijklmn" @567
+  next 0 "ijklmnop" @576
+  enter 0 @619
+    next -1 "ijklmnop" @646
+  next 0 "jklmnopqr" @674
+  enter 0 @675
+    next -1 "jklmnopqr" @711
+  next 0 "klmnopqrst" @722
+  enter -1 @764
+  next 0 "lmnopqrstuv" @816
+  enter 0 @868
+    next -1 "lmnopqrstuv" @919
+  next 0 "mnopqrstuvwx" @932
+  enter 0 @1014
+    next -1 "mnopqrstuvwx" @1034
+  next 0 "nopqrstuvwxyz" @1069
+  enter 0 @1070
+    next -1 "nopqrstuvwxyz" @1097
+  next 0 "opqrstuvwxyzab" @1112
+  enter 0 @1194
+    next -1 "opqrstuvwxyzab" @1229
+  next 0 "pqrstuvwxyzabcd" @1247
+  enter -1 @1298
+  next 0 "qrstuvwxyzabcdef" @1315
+  enter 0 @1355
+    next -1 "qrstuvwxyzabcdef" @1406
+  next 0 "rstuvwxyzabcdefgh" @1448
+  enter 0 @1449
+    next -1 "rstuvwxyzabcdefgh" @1508
+  next 0 "stuvwxyzabcdefghij" @1527
+  enter 0 @1609
+    next -1 "stuvwxyzabcdefghij" @1637
+  next 0 "tuvwxyzabcdefghijkl" @1662
+  enter 0 @1711
+    next -1 "tuvwxyzabcdefghijkl" @1746
+  next 0 "uvwxyzabcdefghijklmn" @1767
+  enter -1 @1806
+  next 0 "vwxyzabcdefghijklmnop" @1855
+  enter 0 @1856
+    next -1 "vwxyzabcdefghijklmnop" @1908
+  next 0 "wxyzabcdefghijklmnopqr" @1931
+  enter 0 @1979
+    next -1 "wxyzabcdefghijklmnopqr" @2038
+  next 0 "xyzabcdefghijklmnopqrst" @2070
+  enter 0 @2117
+    next -1 "xyzabcdefghijklmnopqrst" @2144
+  next 0 "yzabcdefghijklmnopqrstuv" @2169
+  enter 0 @2246
+    next -1 "yzabcdefghijklmnopqrstuv" @2282
+  next 0 "zabcdefghijklmnopqrstuvwx" @2338
+  enter -1 @2340
+  next 0 "abcdefghijklmnopqrstuvwxyz" @2367
+  enter 0 @2433
+    next -1 "abcdefghijklmnopqrstuvwxyz" @2484
+  next 0 "bcdefghijklmnopqrstuvwxyzab" @2523
+  enter 0 @2568
+    next -1 "bcdefghijklmnopqrstuvwxyzab" @2628
+  next 0 "cdefghijklmnopqrstuvwxyzabcd" @2657
+  enter 0 @2692
+    next -1 "cdefghijklmnopqrstuvwxyzabcd" @2759
+  next 0 "defghijklmnopqrstuvwxyzabcdef" @2822
+  enter 0 @2823
+    next -1 "defghijklmnopqrstuvwxyzabcdef" @2858
+  next 0 "efghijklmnopqrstuvwxyzabcdefgh" @2889
+  enter -1 @2956
+  next 0 "fghijklmnopqrstuvwxyzabcdefghij" @3002
+  enter 0 @3046
+    next -1 "fghijklmnopqrstuvwxyzabcdefghij" @3097
+  next 0 "ghijklmnopqrstuvwxyzabcdefghijkl" @3130
+  enter 0 @3163
+    next -1 "ghijklmnopqrstuvwxyzabcdefghijkl" @3222
+  next 0 "hijklmnopqrstuvwxyzabcdefghijklmn" @3292
+  enter 0 @3293
+    next -1 "hijklmnopqrstuvwxyzabcdefghijklmn" @3361
+  next 0 "ijklmnopqrstuvwxyzabcdefghijklmnop" @3396
+  enter 0 @3428
+    next -1 "ijklmnopqrstuvwxyzabcdefghijklmnop" @3503
+  next 0 "jklmnopqrstuvwxyzabcdefghijklmnopqr" @3556
+  enter -1 @3599
+  next 0 "klmnopqrstuvwxyzabcdefghijklmnopqrst" @3636
+  enter 0 @3708
+    next -1 "klmnopqrstuvwxyzabcdefghijklmnopqrst" @3760
+  next 0 "lmnopqrstuvwxyzabcdefghijklmnopqrstuv" @3837
+  enter 0 @3838
+    next -1 "lmnopqrstuvwxyzabcdefghijklmnopqrstuv" @3897
+  next 0 "mnopqrstuvwxyzabcdefghijklmnopqrstuvwx" @3936
+  enter 0 @4009
+    next -1 "mnopqrstuvwxyzabcdefghijklmnopqrstuvwx" @4076
+  next 0 "nopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @4136
+  enter 0 @4176
+    next -1 "nopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @4252
+  next 0 "opqrstuvwxyzabcdefghijklmnopqrstuvwxyzab" @4293
+  enter -1 @4324
+  next -1 "r" @4328
+next 1 @4328
+end 0
+== mixed
+init 0
+text -1 @0
+next 0 "r" @2
+attr -1 @3
+enter 0 @3
+  text 0 "\n           " @15
+  next 0 "b" @17
+  attr -1 @18
+  enter 0 @18
+    text 0 "klmnopq" @25
+    next -1 "b" @29
+  text -1 @29
+  next 0 "cd" @32
+  attr 0 "hijklmnopqrstuvwxyzabcdefgh" "cdefghijklmnopqrstuvwxyzabcdefghij" @97
+  attr 0 "b" "cd" @106
+  attr -1 @107
+  enter 0 @107
+    text 0 "lmnopqrstuvwxy" @121
+    next -1 "cd" @126
+  text 0 "\n                                 " @160
+  next 0 "def" @164
+  attr 0 "ijklmnopqrstuvwxyzabcdefghijklmnopqrstuv" "defghijklm" @218
+  attr -1 @219
+  enter 0 @219
+    text 0 "mnopqrstuvwxyzabcdefg" @240
+    next -1 "def" @247
+  text -1 @247
+  next 0 "efgh" @252
+  attr 0 "jklmnopqrstuv" "efghijklmnopqrstuvwxyzabcde" @296
+  attr -1 @297
+  enter 0 @297
+    text 0 "nopqrstuvwxyzabcdefghijklmno" @325
+    next -1 "efgh" @332
+  text 0 "\n              " @347
+  next 0 "fghij" @353
+  attr -1 @355
+  enter -1 @355
+  text -1 @355
+  next 0 "ghijkl" @362
+  attr 0 "lmnopqrstuvwxyzabcdefghijklmnopqrstuvwx" "ghijklmnopqrstuvwxyz" @425
+  attr 0 "b" "ghijkl" @436
+  attr -1 @437
+  enter 0 @437
+    text 0 "pq" @439
+    next -1 "ghijkl" @449
+  text 0 "\n                                    " @486
+  next 0 "hijklmn" @494
+  attr 0 "mnopqrstuvwx" "hijklmnopqrstuvwxyzabcdefghijklmnopqr" @547
+  attr -1 @548
+  enter 0 @548
+    text 0 "qrstuvwxy" @557
+    next -1 "hijklmn" @567
+  text -1 @567
+  next 0 "ijklmnop" @576
+  attr 0 "nopqrstuvwxyzabcdefghijkl" "ijklmnopqrstu" @618
+  attr -1 @619
+  enter 0 @619
+    text 0 "rstuvwxyzabcdefg" @635
+    next -1 "ijklmnop" @646
+  text 0 "\n                 " @664
+  next 0 "jklmnopqr" @674
+  attr -1 @675
+  enter 0 @675
+    text 0 "stuvwxyzabcdefghijklmno" @698
+    next -1 "jklmnopqr" @711
+  text -1 @711
+  next 0 "klmnopqrst" @722
+  attr 0 "pqrstuvwxyz" "klmnop" @743
+  attr 0 "b" "klmnopqrst" @762
+  attr -1 @764
+  enter -1 @764
+  text 0 "\n                                       " @804
+  next 0 "lmnopqrstuv" @816
+  attr 0 "qrstuvwxyzabcdefghijklmn" "lmnopqrstuvwxyzabcdefgh" @867
+  attr -1 @868
+  enter 0 @868
+    text 0 "uvwxyzabcdefghijklmnopqrstuvwxyzabcde" @905
+    next -1 "lmnopqrstuv" @919
+  text -1 @919
+  next 0 "mnopqrstuvwx" @932
+  attr 0 "rstuvwxyzabcdefghijklmnopqrstuvwxyzab" "mnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @1013
+  attr -1 @1014
+  enter 0 @1014
+    text 0 "vwxy" @1018
+    next -1 "mnopqrstuvwx" @1034
+  text 0 "\n                    " @1055
+  next 0 "nopqrstuvwxyz" @1069
+  attr -1 @1070
+  enter 0 @1070
+    text 0 "wxyzabcdefg" @1081
+    next -1 "nopqrstuvwxyz" @1097
+  text -1 @1097
+  next 0 "opqrstuvwxyzab" @1112
+  attr 0 "tuvwxyzabcdefghijklmnop" "opqrstuvwxyzabcdefghijklmnopqrstu" @1172
+  attr 0 "b" "opqrstuvwxyzab" @1193
+  attr -1 @1194
+  enter 0 @1194
+    text 0 "xyzabcdefghijklmno" @1212
+    next -1 "opqrstuvwxyzab" @1229
+  text 0 "\n " @1231
+  next 0 "pqrstuvwxyzabcd" @1247
+  attr 0 "uvwxyzabcdefghijklmnopqrstuvwxyzabcd" "pqrstuvwx" @1296
+  attr -1 @1298
+  enter -1 @1298
+  text -1 @1298
+  next 0 "qrstuvwxyzabcdef" @1315
+  attr 0 "vwxyzabcd" "qrstuvwxyzabcdefghijklmnop" @1354
+  attr -1 @1355
+  enter 0 @1355
+    text 0 "zabcdefghijklmnopqrstuvwxyzabcde" @1387
+    next -1 "qrstuvwxyzabcdef" @1406
+  text 0 "\n                       " @1430
+  next 0 "rstuvwxyzabcdefgh" @1448
+  attr -1 @1449
+  enter 0 @1449
+    text 0 "abcdefghijklmnopqrstuvwxyzabcdefghijklm" @1488
+    next -1 "rstuvwxyzabcdefgh" @1508
+  text -1 @1508
+  next 0 "stuvwxyzabcdefghij" @1527
+  attr 0 "xyzabcdefghijklmnopqrstuvwxyzabcdef" "stuvwxyzabcdefghijk" @1585
+  attr 0 "b" "stuvwxyzabcdefghij" @1608
+  attr -1 @1609
+  enter 0 @1609
+    text 0 "bcdefg" @1615
+    next -1 "stuvwxyzabcdefghij" @1637
+  text 0 "\n    " @1642
+  next 0 "tuvwxyzabcdefghijkl" @1662
+  attr 0 "yzabcdef" "tuvwxyzabcdefghijklmnopqrstuvwxyzabc" @1710
+  attr -1 @1711
+  enter 0 @1711
+    text 0 "cdefghijklmno" @1724
+    next -1 "tuvwxyzabcdefghijkl" @1746
+  text -1 @1746
+  next 0 "uvwxyzabcdefghijklmn" @1767
+  attr 0 "zabcdefghijklmnopqrst" "uvwxyzabcdef" @1804
+  attr -1 @1806
+  enter -1 @1806
+  text 0 "\n                          " @1833
+  next 0 "vwxyzabcdefghijklmnop" @1855
+  attr -1 @1856
+  enter 0 @1856
+    text 0 "efghijklmnopqrstuvwxyzabcde" @1883
+    next -1 "vwxyzabcdefghijklmnop" @1908
+  text -1 @1908
+  next 0 "wxyzabcdefghijklmnopqr" @1931
+  attr 0 "bcdefgh" "wxyza" @1947
+  attr 0 "b" "wxyzabcdefghijklmnopqr" @1978
+  attr -1 @1979
+  enter 0 @1979
+    text 0 "fghijklmnopqrstuvwxyzabcdefghijklm" @2013
+    next -1 "wxyzabcdefghijklmnopqr" @2038
+  text 0 "\n       " @2046
+  next 0 "xyzabcdefghijklmnopqrst" @2070
+  attr 0 "cdefghijklmnopqrstuv" "xyzabcdefghijklmnopqrs" @2116
+  attr -1 @2117
+  enter 0 @2117
+    text 0 "g" @2118
+    next -1 "xyzabcdefghijklmnopqrst" @2144
+  text -1 @2144
+  next 0 "yzabcdefghijklmnopqrstuv" @2169
+  attr 0 "defghijklmnopqrstuvwxyzabcdefghij" "yzabcdefghijklmnopqrstuvwxyzabcdefghijk" @2245
+  attr -1 @2246
+  enter 0 @2246
+    text 0 "hijklmno" @2254
+    next -1 "yzabcdefghijklmnopqrstuv" @2282
+  text 0 "\n                             " @2312
+  next 0 "zabcdefghijklmnopqrstuvwx" @2338
+  attr -1 @2340
+  enter -1 @2340
+  text -1 @2340
+  next 0 "abcdefghijklmnopqrstuvwxyz" @2367
+  attr 0 "fghijklmnopqrstuvwx" "abcdefghijklmnopqrstuvwxyzabcdef" @2422
+  attr 0 "b" "abc" @2432
+  attr -1 @2433
+  enter 0 @2433
+    text 0 "jklmnopqrstuvwxyzabcde" @2455
+    next -1 "abcdefghijklmnopqrstuvwxyz" @2484
+  text 0 "\n          " @2495
+  next 0 "bcdefghijklmnopqrstuvwxyzab" @2523
+  attr 0 "ghijklmnopqrstuvwxyzabcdefghijkl" "bcdefghi" @2567
+  attr -1 @2568
+  enter 0 @2568
+    text 0 "klmnopqrstuvwxyzabcdefghijklm" @2597
+    next -1 "bcdefghijklmnopqrstuvwxyzab" @2628
+  text -1 @2628
+  next 0 "cdefghijklmnopqrstuvwxyzabcd" @2657
+  attr 0 "hijkl" "cdefghijklmnopqrstuvwxyza" @2691
+  attr -1 @2692
+  enter 0 @2692
+    text 0 "lmnopqrstuvwxyzabcdefghijklmnopqrstu" @2728
+    next -1 "cdefghijklmnopqrstuvwxyzabcd" @2759
+  text 0 "\n                                " @2792
+  next 0 "defghijklmnopqrstuvwxyzabcdef" @2822
+  attr -1 @2823
+  enter 0 @2823
+    text 0 "mno" @2826
+    next -1 "defghijklmnopqrstuvwxyzabcdef" @2858
+  text -1 @2858
+  next 0 "efghijklmnopqrstuvwxyzabcdefgh" @2889
+  attr 0 "jklmnopqrstuvwxyzabcdefghijklmn" "efghijklmnopqrstuv" @2942
+  attr 0 "b" "efghijk" @2954
+  attr -1 @2956
+  enter -1 @2956
+  text 0 "\n             " @2970
+  next 0 "fghijklmnopqrstuvwxyzabcdefghij" @3002
+  attr 0 "klmn" "fghijklmnopqrstuvwxyzabcdefghijklmn" @3045
+  attr -1 @3046
+  enter 0 @3046
+    text 0 "opqrstuvwxyzabcde" @3063
+    next -1 "fghijklmnopqrstuvwxyzabcdefghij" @3097
+  text -1 @3097
+  next 0 "ghijklmnopqrstuvwxyzabcdefghijkl" @3130
+  attr 0 "lmnopqrstuvwxyzab" "ghijklmnopq" @3162
+  attr -1 @3163
+  enter 0 @3163
+    text 0 "pqrstuvwxyzabcdefghijklm" @3187
+    next -1 "ghijklmnopqrstuvwxyzabcdefghijkl" @3222
+  text 0 "\n                                   " @3258
+  next 0 "hijklmnopqrstuvwxyzabcdefghijklmn" @3292
+  attr -1 @3293
+  enter 0 @3293
+    text 0 "qrstuvwxyzabcdefghijklmnopqrstu" @3324
+    next -1 "hijklmnopqrstuvwxyzabcdefghijklmn" @3361
+  text -1 @3361
+  next 0 "ijklmnopqrstuvwxyzabcdefghijklmnop" @3396
+  attr 0 "nop" "ijkl" @3407
+  attr 0 "b" "ijklmnopqrs" @3427
+  attr -1 @3428
+  enter 0 @3428
+    text 0 "rstuvwxyzabcdefghijklmnopqrstuvwxyzabc" @3466
+    next -1 "ijklmnopqrstuvwxyzabcdefghijklmnop" @3503
+  text 0 "\n                " @3520
+  next 0 "jklmnopqrstuvwxyzabcdefghijklmnopqr" @3556
+  attr 0 "opqrstuvwxyzabcd" "jklmnopqrstuvwxyzabcd" @3597
+  attr -1 @3599
+  enter -1 @3599
+  text -1 @3599
+  next 0 "klmnopqrstuvwxyzabcdefghijklmnopqrst" @3636
+  attr 0 "pqrstuvwxyzabcdefghijklmnopqr" "klmnopqrstuvwxyzabcdefghijklmnopqrstuv" @3707
+  attr -1 @3708
+  enter 0 @3708
+    text 0 "tuvwxyzabcde" @3720
+    next -1 "klmnopqrstuvwxyzabcdefghijklmnopqrst" @3760
+  text 0 "\n                                      " @3799
+  next 0 "lmnopqrstuvwxyzabcdefghijklmnopqrstuv" @3837
+  attr -1 @3838
+  enter 0 @3838
+    text 0 "uvwxyzabcdefghijklm" @3857
+    next -1 "lmnopqrstuvwxyzabcdefghijklmnopqrstuv" @3897
+  text -1 @3897
+  next 0 "mnopqrstuvwxyzabcdefghijklmnopqrstuvwx" @3936
+  attr 0 "rstuvwxyzabcdef" "mnopqrstuvwxyzabcdefghijklmnopq" @3986
+  attr 0 "b" "mnopqrstuvwxyza" @4008
+  attr -1 @4009
+  enter 0 @4009
+    text 0 "vwxyzabcdefghijklmnopqrstu" @4035
+    next -1 "mnopqrstuvwxyzabcdefghijklmnopqrstuvwx" @4076
+  text 0 "\n                   " @4096
+  next 0 "nopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @4136
+  attr 0 "stuvwxyzabcdefghijklmnopqrst" "nopqrst" @4175
+  attr -1 @4176
+  enter 0 @4176
+    text 0 "wxyzabcdefghijklmnopqrstuvwxyzabc" @4209
+    next -1 "nopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @4252
+  text -1 @4252
+  next 0 "opqrstuvwxyzabcdefghijklmnopqrstuvwxyzab" @4293
+  attr 0 "t" "opqrstuvwxyzabcdefghijkl" @4322
+  attr -1 @4324
+  enter -1 @4324
+  text -1 @4324
+  next -1 "r" @4328
+text 1 @4328
+end 0
+== random 1
+init 0
+next 0 "r" @2
+attr -1 @3
+value 0 "\n           " @15
+enter -1 @15
+next 1 @4328
+end 0
+== random 2
+init 0
+next 0 "r" @2
+attr -1 @3
+enter 0 @3
+  next 0 "b" @17
+  attr -1 @18
+  enter 0 @18
+    next -1 "b" @29
+  next 0 "cd" @32
+  attr 0 "hijklmnopqrstuvwxyzabcdefgh" "cdefghijklmnopqrstuvwxyzabcdefghij" @97
+  attr 0 "b" "cd" @106
+  enter 0 @107
+    next -1 "cd" @126
+  next 0 "def" @164
+  enter 0 @219
+  value -1 @219
+    next -1 "def" @247
+  next 0 "efgh" @252
+  attr 0 "jklmnopqrstuv" "efghijklmnopqrstuvwxyzabcde" @296
+  attr -1 @297
+  value 0 "nopqrstuvwxyzabcdefghijklmno" @325
+  enter -1 @325
+  next 0 "fghij" @353
+  next 0 "ghijkl" @362
+  attr 0 "lmnopqrstuvwxyzabcdefghijklmnopqrstuvwx" "ghijklmnopqrstuvwxyz" @425
+  attr 0 "b" "ghijkl" @436
+  attr -1 @437
+  attr -1 @437
+  attr -1 @437
+  text 0 "\n                                    " @486
+  next 0 "hijklmn" @494
+  value 0 "qrstuvwxy" @557
+  enter -1 @557
+  text -1 @567
+  next 0 "ijklmnop" @576
+  attr 0 "nopqrstuvwxyzabcdefghijkl" "ijklmnopqrstu" @618
+  attr -1 @619
+  enter 0 @619
+    next -1 "ijklmnop" @646
+  next 0 "jklmnopqr" @674
+  attr -1 @675
+  enter 0 @675
+    next -1 "jklmnopqr" @711
+  next 0 "klmnopqrst" @722
+  attr 0 "pqrstuvwxyz" "klmnop" @743
+  attr 0 "b" "klmnopqrst" @762
+  attr -1 @764
+  value -1 @764
+  enter -1 @764
+  text 0 "\n                                       " @804
+  next 0 "lmnopqrstuv" @816
+  attr 0 "qrstuvwxyzabcdefghijklmn" "lmnopqrstuvwxyzabcdefgh" @867
+  attr -1 @868
+  value 0 "uvwxyzabcdefghijklmnopqrstuvwxyzabcde" @905
+  enter -1 @905
+  next 0 "mnopqrstuvwx" @932
+  attr 0 "rstuvwxyzabcdefghijklmnopqrstuvwxyzab" "mnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @1013
+  enter 0 @1014
+    text 0 "vwxy" @1018
+    next -1 "mnopqrstuvwx" @1034
+  text 0 "\n                    " @1055
+  next 0 "nopqrstuvwxyz" @1069
+  attr -1 @1070
+  enter 0 @1070
+    text 0 "wxyzabcdefg" @1081
+    next -1 "nopqrstuvwxyz" @1097
+  text -1 @1097
+  next 0 "opqrstuvwxyzab" @1112
+  attr 0 "tuvwxyzabcdefghijklmnop" "opqrstuvwxyzabcdefghijklmnopqrstu" @1172
+  attr 0 "b" "opqrstuvwxyzab" @1193
+  attr -1 @1194
+  attr -1 @1194
+  next 0 "pqrstuvwxyzabcd" @1247
+  value -1 @1298
+  next 0 "qrstuvwxyzabcdef" @1315
+  attr 0 "vwxyzabcd" "qrstuvwxyzabcdefghijklmnop" @1354
+  attr -1 @1355
+  value 0 "zabcdefghijklmnopqrstuvwxyzabcde" @1387
+  enter -1 @1387
+  next 0 "rstuvwxyzabcdefgh" @1448
+  enter 0 @1449
+    next -1 "rstuvwxyzabcdefgh" @1508
+  text -1 @1508
+  next 0 "stuvwxyzabcdefghij" @1527
+  attr 0 "xyzabcdefghijklmnopqrstuvwxyzabcdef" "stuvwxyzabcdefghijk" @1585
+  enter 0 @1609
+  value -1 @1609
+    next -1 "stuvwxyzabcdefghij" @1637
+  next 0 "tuvwxyzabcdefghijkl" @1662
+  attr 0 "yzabcdef" "tuvwxyzabcdefghijklmnopqrstuvwxyzabc" @1710
+  attr -1 @1711
+  enter 0 @1711
+  leave 0 @1746
+  next 0 "uvwxyzabcdefghijklmn" @1767
+  attr 0 "zabcdefghijklmnopqrst" "uvwxyzabcdef" @1804
+  attr -1 @1806
+  enter -1 @1806
+  next 0 "vwxyzabcdefghijklmnop" @1855
+  attr -1 @1856
+  value 0 "efghijklmnopqrstuvwxyzabcde" @1883
+  next 0 "wxyzabcdefghijklmnopqr" @1931
+  enter 0 @1979
+    next -1 "wxyzabcdefghijklmnopqr" @2038
+  next 0 "xyzabcdefghijklmnopqrst" @2070
+  attr 0 "cdefghijklmnopqrstuv" "xyzabcdefghijklmnopqrs" @2116
+  attr -1 @2117
+  enter 0 @2117
+    next -1 "xyzabcdefghijklmnopqrst" @2144
+  next 0 "yzabcdefghijklmnopqrstuv" @2169
+  attr 0 "defghijklmnopqrstuvwxyzabcdefghij" "yzabcdefghijklmnopqrstuvwxyzabcdefghijk" @2245
+  next 0 "zabcdefghijklmnopqrstuvwx" @2338
+  attr -1 @2340
+  enter -1 @2340
+  text -1 @2340
+  next 0 "abcdefghijklmnopqrstuvwxyz" @2367
+  attr 0 "fghijklmnopqrstuvwx" "abcdefghijklmnopqrstuvwxyzabcdef" @2422
+  value 0 "jklmnopqrstuvwxyzabcde" @2455
+  enter -1 @2455
+  text 0 "\n          " @2495
+  next 0 "bcdefghijklmnopqrstuvwxyzab" @2523
+  attr 0 "ghijklmnopqrstuvwxyzabcdefghijkl" "bcdefghi" @2567
+  attr -1 @2568
+  attr -1 @2568
+  attr -1 @2568
+  next 0 "cdefghijklmnopqrstuvwxyzabcd" @2657
+  attr 0 "hijkl" "cdefghijklmnopqrstuvwxyza" @2691
+  attr -1 @2692
+  value 0 "lmnopqrstuvwxyzabcdefghijklmnopqrstu" @2728
+  enter -1 @2728
+  text 0 "\n                                " @2792
+  next 0 "defghijklmnopqrstuvwxyzabcdef" @2822
+  attr -1 @2823
+  attr -1 @2823
+  attr -1 @2823
+  next 0 "efghijklmnopqrstuvwxyzabcdefgh" @2889
+  attr 0 "jklmnopqrstuvwxyzabcdefghijklmn" "efghijklmnopqrstuv" @2942
+  attr 0 "b" "efghijk" @2954
+  attr -1 @2956
+  attr -1 @2956
+  next 0 "fghijklmnopqrstuvwxyzabcdefghij" @3002
+  attr 0 "klmn" "fghijklmnopqrstuvwxyzabcdefghijklmn" @3045
+  attr -1 @3046
+  next 0 "ghijklmnopqrstuvwxyzabcdefghijkl" @3130
+  attr 0 "lmnopqrstuvwxyzab" "ghijklmnopq" @3162
+  attr -1 @3163
+  leave 0 @4328
+next 1 @4328
+end 0
+== random 3
+init 0
+next 0 "r" @2
+attr -1 @3
+attr -1 @3
+attr -1 @3
+next 1 @4328
+end 0

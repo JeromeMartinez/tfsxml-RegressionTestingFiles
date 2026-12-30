@@ -1,0 +1,284 @@
+== tree
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 number "b" @20
+  value 0 number "31415926" @28
+  next 0 number "cd" @61
+  value 0 number "-31415.926535897" @77
+  next 0 boolean "def" @125
+  value 0 boolean "true" @129
+  next 0 array "efgh" @149
+  enter 0 @150
+    next 0 string - @150
+    value 0 string "efghijklmnopqrstuvwxyzabcde" @179
+    next 0 number - @181
+    value 0 number "4" @182
+    next -1 "]" @183
+  next 0 string "fghij" @218
+  value 0 string "ijk" @223
+  next 0 number "ghijkl" @271
+  value 0 number "3141592653" @281
+  next 0 number "hijklmn" @303
+  value 0 number "-31415.9265358979" @320
+  next 0 boolean "ijklmnop" @355
+  value 0 boolean "false" @360
+  next 0 array "jklmnopqr" @410
+  enter 0 @411
+    next 0 string - @411
+    value 0 string "jklmnopqrstuvwxyzabcdefghijklm" @443
+    next 0 number - @445
+    value 0 number "9" @446
+    next -1 "]" @447
+  next 0 string "klmnopqrst" @469
+  value 0 string "nopqrs" @477
+  next 0 number "lmnopqrstuv" @514
+  value 0 number "31415926535" @525
+  next 0 number "mnopqrstuvwx" @575
+  value 0 number "-314159.92653589793" @594
+  next 0 null "nopqrstuvwxyz" @618
+  value 0 null "null" @622
+  next 0 array "opqrstuvwxyzab" @659
+  enter 0 @660
+    next 0 string - @660
+    value 0 string "opqrstuvwxyzabcdefghijklmnopqrstu" @695
+    next 0 number - @697
+    value 0 number "14" @699
+    next -1 "]" @700
+  next 0 string "pqrstuvwxyzabcd" @752
+  value 0 string "stuvwxyza" @763
+  next 0 number "qrstuvwxyzabcdef" @787
+  value 0 number "3141592653589" @800
+  next 0 number "rstuvwxyzabcdefgh" @839
+  value 0 number "-3.9" @843
+  next 0 boolean "stuvwxyzabcdefghij" @895
+  value 0 boolean "true" @899
+  next 0 array "tuvwxyzabcdefghijkl" @925
+  enter 0 @926
+    next 0 string - @926
+    value 0 string "tuvwxyzabcdefghijklmnopqrstuvwxyzabc" @964
+    next 0 number - @966
+    value 0 number "19" @968
+    next -1 "]" @969
+  next 0 string "uvwxyzabcdefghijklmn" @1008
+  value 0 string "xyzabcdefghi" @1022
+  next 0 number "vwxyzabcdefghijklmnop" @1076
+  value 0 number "31415926535897" @1090
+  next 0 number "wxyzabcdefghijklmnopqr" @1157
+  value 0 number "-3.92" @1162
+  next 0 boolean "xyzabcdefghijklmnopqrst" @1203
+  value 0 boolean "false" @1208
+  next 0 array "yzabcdefghijklmnopqrstuv" @1262
+  enter 0 @1263
+    next 0 string - @1263
+    value 0 string "yzabcdefghijklmnopqrstuvwxyzabcdefghijk" @1304
+    next 0 number - @1306
+    value 0 number "24" @1308
+    next -1 "]" @1309
+  next 0 string "zabcdefghijklmnopqrstuvwx" @1378
+  value 0 string "cdefghijklmnopq" @1395
+  next 0 number "abcdefghijklmnopqrstuvwxyz" @1436
+  value 0 number "3141592653589793" @1452
+  next 0 number "bcdefghijklmnopqrstuvwxyzab" @1508
+  value 0 number "-31.926" @1515
+  next 0 null "cdefghijklmnopqrstuvwxyzabcd" @1584
+  value 0 null "null" @1588
+  next 0 array "defghijklmnopqrstuvwxyzabcdef" @1631
+  enter 0 @1632
+    next 0 string - @1632
+    value 0 string "d" @1635
+    next 0 number - @1637
+    value 0 number "29" @1639
+    next -1 "]" @1640
+  next 0 string "efghijklmnopqrstuvwxyzabcdefgh" @1696
+  value 0 string "hijklmnopqrstuvwxy" @1716
+  next 0 number "fghijklmnopqrstuvwxyzabcdefghij" @1787
+  value 0 number "31415926535897932" @1804
+  next 0 number "ghijklmnopqrstuvwxyzabcdefghijkl" @1847
+  value 0 number "-31.926" @1854
+  next 0 boolean "hijklmnopqrstuvwxyzabcdefghijklmn" @1912
+  value 0 boolean "true" @1916
+  next 0 array "ijklmnopqrstuvwxyzabcdefghijklmnop" @1987
+  enter 0 @1988
+    next 0 string - @1988
+    value 0 string "ijkl" @1994
+    next 0 number - @1996
+    value 0 number "34" @1998
+    next -1 "]" @1999
+  next 0 string "jklmnopqrstuvwxyzabcdefghijklmnopqr" @2044
+  value 0 string "mnopqrstuvwxyzabcdefg" @2067
+  next 0 number "klmnopqrstuvwxyzabcdefghijklmnopqrst" @2125
+  value 0 number "3141592653589793238" @2144
+  next 0 number "lmnopqrstuvwxyzabcdefghijklmnopqrstuv" @2217
+  value 0 number "-31.9265" @2225
+  next 0 boolean "mnopqrstuvwxyzabcdefghijklmnopqrstuvwx" @2270
+  value 0 boolean "false" @2275
+  next 0 array "nopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @2335
+  enter 0 @2336
+    next 0 string - @2336
+    value 0 string "nopqrst" @2345
+    next 0 number - @2347
+    value 0 number "39" @2349
+    next -1 "]" @2350
+  next 0 string "opqrstuvwxyzabcdefghijklmnopqrstuvwxyzab" @2423
+  value 0 string "rstuvwxyzabcdefghijklmno" @2449
+  next -1 "}" @2450
+next 1 @2450
+end 0
+== value
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 number "b" @20
+  value 0 number "31415926" @28
+  next 0 number "cd" @61
+  value 0 number "-31415.926535897" @77
+  next 0 boolean "def" @125
+  value 0 boolean "true" @129
+  next 0 array "efgh" @149
+  value -1 @149
+  next 0 string "fghij" @218
+  value 0 string "ijk" @223
+  next 0 number "ghijkl" @271
+  value 0 number "3141592653" @281
+  next 0 number "hijklmn" @303
+  value 0 number "-31415.9265358979" @320
+  next 0 boolean "ijklmnop" @355
+  value 0 boolean "false" @360
+  next 0 array "jklmnopqr" @410
+  value -1 @410
+  next 0 string "klmnopqrst" @469
+  value 0 string "nopqrs" @477
+  next 0 number "lmnopqrstuv" @514
+  value 0 number "31415926535" @525
+  next 0 number "mnopqrstuvwx" @575
+  value 0 number "-314159.92653589793" @594
+  next 0 null "nopqrstuvwxyz" @618
+  value 0 null "null" @622
+  next 0 array "opqrstuvwxyzab" @659
+  value -1 @659
+  next 0 string "pqrstuvwxyzabcd" @752
+  value 0 string "stuvwxyza" @763
+  next 0 number "qrstuvwxyzabcdef" @787
+  value 0 number "3141592653589" @800
+  next 0 number "rstuvwxyzabcdefgh" @839
+  value 0 number "-3.9" @843
+  next 0 boolean "stuvwxyzabcdefghij" @895
+  value 0 boolean "true" @899
+  next 0 array "tuvwxyzabcdefghijkl" @925
+  value -1 @925
+  next 0 string "uvwxyzabcdefghijklmn" @1008
+  value 0 string "xyzabcdefghi" @1022
+  next 0 number "vwxyzabcdefghijklmnop" @1076
+  value 0 number "31415926535897" @1090
+  next 0 number "wxyzabcdefghijklmnopqr" @1157
+  value 0 number "-3.92" @1162
+  next 0 boolean "xyzabcdefghijklmnopqrst" @1203
+  value 0 boolean "false" @1208
+  next 0 array "yzabcdefghijklmnopqrstuv" @1262
+  value -1 @1262
+  next 0 string "zabcdefghijklmnopqrstuvwx" @1378
+  value 0 string "cdefghijklmnopq" @1395
+  next 0 number "abcdefghijklmnopqrstuvwxyz" @1436
+  value 0 number "3141592653589793" @1452
+  next 0 number "bcdefghijklmnopqrstuvwxyzab" @1508
+  value 0 number "-31.926" @1515
+  next 0 null "cdefghijklmnopqrstuvwxyzabcd" @1584
+  value 0 null "null" @1588
+  next 0 array "defghijklmnopqrstuvwxyzabcdef" @1631
+  value -1 @1631
+  next 0 string "efghijklmnopqrstuvwxyzabcdefgh" @1696
+  value 0 string "hijklmnopqrstuvwxy" @1716
+  next 0 number "fghijklmnopqrstuvwxyzabcdefghij" @1787
+  value 0 number "31415926535897932" @1804
+  next 0 number "ghijklmnopqrstuvwxyzabcdefghijkl" @1847
+  value 0 number "-31.926" @1854
+  next 0 boolean "hijklmnopqrstuvwxyzabcdefghijklmn" @1912
+  value 0 boolean "true" @1916
+  next 0 array "ijklmnopqrstuvwxyzabcdefghijklmnop" @1987
+  value -1 @1987
+  next 0 string "jklmnopqrstuvwxyzabcdefghijklmnopqr" @2044
+  value 0 string "mnopqrstuvwxyzabcdefg" @2067
+  next 0 number "klmnopqrstuvwxyzabcdefghijklmnopqrst" @2125
+  value 0 number "3141592653589793238" @2144
+  next 0 number "lmnopqrstuvwxyzabcdefghijklmnopqrstuv" @2217
+  value 0 number "-31.9265" @2225
+  next 0 boolean "mnopqrstuvwxyzabcdefghijklmnopqrstuvwx" @2270
+  value 0 boolean "false" @2275
+  next 0 array "nopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @2335
+  value -1 @2335
+  next 0 string "opqrstuvwxyzabcdefghijklmnopqrstuvwxyzab" @2423
+  value 0 string "rstuvwxyzabcdefghijklmno" @2449
+  next -1 "}" @2450
+next 1 @2450
+end 0
+== skip
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 number "b" @20
+  next 0 number "cd" @61
+  next 0 boolean "def" @125
+  next 0 array "efgh" @149
+  next 0 string "fghij" @218
+  next 0 number "ghijkl" @271
+  next 0 number "hijklmn" @303
+  next 0 boolean "ijklmnop" @355
+  next 0 array "jklmnopqr" @410
+  next 0 string "klmnopqrst" @469
+  next 0 number "lmnopqrstuv" @514
+  next 0 number "mnopqrstuvwx" @575
+  next 0 null "nopqrstuvwxyz" @618
+  next 0 array "opqrstuvwxyzab" @659
+  next 0 string "pqrstuvwxyzabcd" @752
+  next 0 number "qrstuvwxyzabcdef" @787
+  next 0 number "rstuvwxyzabcdefgh" @839
+  next 0 boolean "stuvwxyzabcdefghij" @895
+  next 0 array "tuvwxyzabcdefghijkl" @925
+  next 0 string "uvwxyzabcdefghijklmn" @1008
+  next 0 number "vwxyzabcdefghijklmnop" @1076
+  next 0 number "wxyzabcdefghijklmnopqr" @1157
+  next 0 boolean "xyzabcdefghijklmnopqrst" @1203
+  next 0 array "yzabcdefghijklmnopqrstuv" @1262
+  next 0 string "zabcdefghijklmnopqrstuvwx" @1378
+  next 0 number "abcdefghijklmnopqrstuvwxyz" @1436
+  next 0 number "bcdefghijklmnopqrstuvwxyzab" @1508
+  next 0 null "cdefghijklmnopqrstuvwxyzabcd" @1584
+  next 0 array "defghijklmnopqrstuvwxyzabcdef" @1631
+  next 0 string "efghijklmnopqrstuvwxyzabcdefgh" @1696
+  next 0 number "fghijklmnopqrstuvwxyzabcdefghij" @1787
+  next 0 number "ghijklmnopqrstuvwxyzabcdefghijkl" @1847
+  next 0 boolean "hijklmnopqrstuvwxyzabcdefghijklmn" @1912
+  next 0 array "ijklmnopqrstuvwxyzabcdefghijklmnop" @1987
+  next 0 string "jklmnopqrstuvwxyzabcdefghijklmnopqr" @2044
+  next 0 number "klmnopqrstuvwxyzabcdefghijklmnopqrst" @2125
+  next 0 number "lmnopqrstuvwxyzabcdefghijklmnopqrstuv" @2217
+  next 0 boolean "mnopqrstuvwxyzabcdefghijklmnopqrstuvwx" @2270
+  next 0 array "nopqrstuvwxyzabcdefghijklmnopqrstuvwxyz" @2335
+  next 0 string "opqrstuvwxyzabcdefghijklmnopqrstuvwxyzab" @2423
+  next -1 "}" @2450
+next 1 @2450
+end 0
+== random 1
+init 0
+next 0 object - @0
+enter 0 @1
+  next 0 number "b" @20
+  enter -1 @20
+  value 0 number "31415926" @28
+leave 0 @2450
+next 1 @2450
+end 0
+== random 2
+init 0
+next 0 object - @0
+leave -1 @0
+next 1 @2450
+end 0
+== random 3
+init 0
+next 0 object - @0
+value -1 @0
+value -1 @0
+next 1 @2450
+end 0
