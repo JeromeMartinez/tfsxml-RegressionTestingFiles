@@ -1,0 +1,50 @@
+#### mode 0
+result=0 error=0,0,"XML_SUCCESS",0 bom=0
+str="Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0"
+document (null) line=1 ids=-1,1,1,-1,-1,01
+  element "a" line=1 ids=0,2,2,-1,-1,01 closing=0 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=2,2,-1,-1,-1,-1,2,2,-1,-1
+  missing=1300
+    element "b" line=1 ids=1,3,3,-1,-1,01 closing=0 text="x\x0Ay" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,-1,-1,-1,-1,-1,-1
+  missing=1300
+      text "x\x0Ay" line=1 ids=2,-1,-1,-1,-1,11
+root=1
+print 25 "<a>\x0A    <b>x\x0Ay</b>\x0A</a>\x0A"
+compact 18 "<a><b>x\x0Ay</b></a>"
+root 25 "<a>\x0A    <b>x\x0Ay</b>\x0A</a>\x0A"
+root_depth 48 "        <a>\x0A            <b>x\x0Ay</b>\x0A        </a>"
+child 11 "<b>x\x0Ay</b>"
+clear=0,"Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0",1
+#### mode 1: same as mode 0
+#### mode 2: same as mode 0
+#### mode 3
+result=0 error=0,0,"XML_SUCCESS",0 bom=0
+str="Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0"
+document (null) line=1 ids=-1,1,1,-1,-1,01
+  element "a" line=1 ids=0,2,2,-1,-1,01 closing=0 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=2,2,-1,-1,-1,-1,2,2,-1,-1
+  missing=1300
+    element "b" line=1 ids=1,3,3,-1,-1,01 closing=0 text="x\x0Ay" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,-1,-1,-1,-1,-1,-1
+  missing=1300
+      text "x\x0Ay" line=1 ids=2,-1,-1,-1,-1,11
+root=1
+print 22 "<a>\x0A    <b></b>\x0A</a>\x0A"
+compact 15 "<a><b></b></a>"
+root 25 "<a>\x0A    <b>x\x0Ay</b>\x0A</a>\x0A"
+root_depth 48 "        <a>\x0A            <b>x\x0Ay</b>\x0A        </a>"
+child 11 "<b>x\x0Ay</b>"
+clear=0,"Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0",1
+#### mode 4
+result=0 error=0,0,"XML_SUCCESS",0 bom=0
+str="Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0"
+document (null) line=1 ids=-1,1,1,-1,-1,01
+  element "a" line=1 ids=0,2,2,-1,-1,01 closing=0 text=(null) int=19,-7 unsigned=19,7 int64=19,-7 bool=19,1 double=19,-7.5 float=19,7.5 nav=2,2,-1,-1,-1,-1,2,2,-1,-1
+  missing=1300
+    element "b" line=1 ids=1,3,3,-1,-1,01 closing=0 text="x y" int=18,-7 unsigned=18,7 int64=18,-7 bool=18,1 double=18,-7.5 float=18,7.5 nav=-1,-1,-1,-1,-1,-1,-1,-1
+  missing=1300
+      text "x y" line=1 ids=2,-1,-1,-1,-1,11
+root=1
+print 25 "<a>\x0A    <b>x y</b>\x0A</a>\x0A"
+compact 18 "<a><b>x y</b></a>"
+root 25 "<a>\x0A    <b>x y</b>\x0A</a>\x0A"
+root_depth 48 "        <a>\x0A            <b>x y</b>\x0A        </a>"
+child 11 "<b>x y</b>"
+clear=0,"Error=XML_SUCCESS ErrorID=0 (0x0) Line number=0",1
