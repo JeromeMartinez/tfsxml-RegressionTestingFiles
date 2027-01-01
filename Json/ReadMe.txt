@@ -6,6 +6,8 @@ content, values are invented), they contain no third-party content.
 They are dedicated to the public domain (CC0 1.0).
 
 Each NAME.json file has its expected trace in NAME.json.txt.
+Simdjson.txt has one line per file, with a hash of all the results of the
+simdjson compatibility layer.
 Files must not be modified by tools changing line endings (see .gitattributes).
 
 Directories:

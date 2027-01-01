@@ -11,8 +11,9 @@ Streamable XML parser.
   `RegressionTest_TinyXml2` tool and as seed corpus for its fuzzing, see
   [TinyXml2/ReadMe.txt](TinyXml2/ReadMe.txt).
 - `Json`: JSON files with the expected traces of tfsjson (`NAME.json.txt`), for
-  the `RegressionTest` tool and as seed corpus for its fuzzing, see
-  [Json/ReadMe.txt](Json/ReadMe.txt).
+  the `RegressionTest` tool and as seed corpus for its fuzzing, and with the
+  expected results of its simdjson compatibility layer (`Simdjson.txt`), for the
+  `RegressionTest_Simdjson` tool, see [Json/ReadMe.txt](Json/ReadMe.txt).
 
 All the files were written for the test suite, they contain no third-party
 content and are dedicated to the public domain (CC0 1.0).
@@ -35,7 +36,8 @@ Files are compared byte per byte, line endings included (see `.gitattributes`).
 
 After adding a test file, generate its expected trace with
 `RegressionTest --update` (`RegressionTest_TinyXml2 --update` in `TinyXml2`)
-and check it by reading it, see the
+and check it by reading it, and for a JSON file update `Simdjson.txt` with
+`RegressionTest_Simdjson --update`, see the
 [regression test protocol](https://github.com/MediaArea/tfsxml/blob/main/Source/Doc/RegressionTest.md).
 
 A change of the behavior of tfsxml comes with updated expected traces here, in
